@@ -2,164 +2,212 @@
   "categories": {
     "jobs_japan": [
       {
+        "id": "84631b7b6b94c4b4b9c8bb4c0eee4b6040e13364",
+        "published": "2026-12-26T21:05:17+00:00",
+        "source": "note",
+        "summary": "退職日が決まった瞬間、肩の力がふっと抜けますよね。ところが、ほっとできるのは本当に束の間。有給はいつ使えばいいのか、最後の給料はいくら振り込まれるのか、退職後の保険や年金はいつまでに何をすればいいのか。別々の方向から、質問が一気に押し寄せてきます。 正直、私はこの時期がいちばん落ち着きませんでした。引き継ぎの資料を作りながら、頭の片隅ではずっと「何か忘れていないか」と考えている状態です。しかも、どれも期限やお金が絡む話ばかり。後回しにするほど、選べる手が減っていきます。 続きをみる",
+        "title": "最後の給料が減る｜エンジニア退職、有給と手続き5つ",
+        "url": "https://note.com/kumikomi_job/n/nc29be74f0ceb"
+      },
+      {
+        "id": "b079808e7170cd4a22572aa9cfd5ce91c6277f13",
+        "published": "2026-12-26T21:02:46+00:00",
+        "source": "note",
+        "summary": "「年明けから本格的に応募しよう」と決めたのに、職務経歴書を開くたびに手が止まる。年末は特に、そんな人が増えます。 止まる理由は、書く材料がないからではありません。直す場所が多すぎて、どこから手をつけるか決まっていないからです。今日は、30分で「応募に出せる形」まで持っていく順番を書きます。完璧を目指すのではなく、出せる形にすることが目的です。 続きをみる",
+        "title": "年明けに応募するなら今日やること｜職務経歴書を30分で「出せる形」にする順番",
+        "url": "https://note.com/mensetsu_kobo/n/n050f4149cfb2"
+      },
+      {
+        "id": "16a1d2f443a6bcba6ea1321941013c59607fe368",
+        "published": "2026-12-26T20:59:54+00:00",
+        "source": "note",
+        "summary": "未経験の職種に応募する時、「自分にはアピールできる経験がない」と思ってしまうことがある。 でも、職種が変わっても、仕事の中で身につけた能力までゼロになるわけではない。大事なのは、前職の業務名を並べるだけではなく、応募先でも使える行動に言い換えることだ。 続きをみる",
+        "title": "未経験転職、職務経歴書に書くことがない？ 前職の経験を武器にする3つの言い換え",
+        "url": "https://note.com/kapipara44127/n/n97157ecd24dc"
+      },
+      {
+        "id": "621b73b934ec2c0184a87d6822dfb060aecfd228",
+        "published": "2026-12-26T20:57:45+00:00",
+        "source": "note",
+        "summary": "▶︎ 【ESの超裏技】全企業で選考通過率が爆上がりする超裏技はこちら JALグランドサービスの仕事体験で、搭載業務のどこを効率化できると提案する？ 続きをみる",
+        "title": "JALグランドサービスの搭載業務はどこまで効率化できる？仕事体験で提案に生かす安全確認の視点",
+        "url": "https://note.com/right_thyme4271/n/ne667bc002623"
+      },
+      {
+        "id": "b12429a355df2a731b2bf1970698139ef6d13c33",
+        "published": "2026-12-26T20:57:38+00:00",
+        "source": "note",
+        "summary": "40代、民間企業から公務員へ。転職して1年が経ちました。 続きをみる",
+        "title": "年収100万円減。20年勤めた会社を辞め、40代で公務員になった。あれから1年。",
+        "url": "https://note.com/super_daphne924/n/n928899c412f7"
+      },
+      {
+        "id": "07c248d7d99b203f1203af281d6e905754ee1b11",
+        "published": "2026-12-26T20:52:28+00:00",
+        "source": "note",
+        "summary": "▶︎ 【ESの超裏技】全企業で選考通過率が爆上がりする超裏技はこちら アトレの駅ビルではどこを見て、開発志望を面接でどう説明する？ 続きをみる",
+        "title": "アトレ（駅ビル）の新卒採用で開発を志すなら、初年度の営業部配属をキャリアプランにどう描く？",
+        "url": "https://note.com/right_thyme4271/n/nff71a8313620"
+      },
+      {
+        "id": "c8363c6ebccacbd011a1fd971a3b2a91f1a8a8af",
+        "published": "2026-12-26T20:46:28+00:00",
+        "source": "note",
+        "summary": "おはようございます。12月27日、日曜の朝刊です。 今日のメインは、冬のボーナスです。 続きをみる",
+        "title": "12月27日朝刊｜冬ボーナス104万9,991円は、物価高に勝ったのか",
+        "url": "https://note.com/lucky_vole9019/n/n409e7faabc4a"
+      },
+      {
+        "id": "37b4c972c0eb0ca9ad33946447fd0e0751267057",
+        "published": "2026-12-26T20:30:45+00:00",
+        "source": "note",
+        "summary": "▶︎ 【ESの超裏技】全企業で選考通過率が爆上がりする超裏技はこちら シャンソン化粧品の研究開発職を目指すなら、対面試作とWEB処方設計で何を準備する？ 続きをみる",
+        "title": "研究開発職を目指すならシャンソン化粧品の対面試作とWEB処方設計で準備をどう変える？",
+        "url": "https://note.com/right_thyme4271/n/n30a94139201c"
+      },
+      {
+        "id": "5aae7bc3bcd5acd44f1da8f488c112c620939996",
+        "published": "2026-12-26T20:19:04+00:00",
+        "source": "note",
+        "summary": "「なぜ同業他社ではなく、うちなのですか」 この質問に、採用サイトの言葉だけで答えるのは難しいものです。採用サイトは、どの会社も魅力的に書かれているからです。 続きをみる",
+        "title": "【IR資料活用講座】志望動機と面接で差がつく企業研究。日系の決算説明資料から外資の10-Kまで｜キャリアフォーラム2027完全対策",
+        "url": "https://note.com/bostoncareer/n/n684f207b1295"
+      },
+      {
+        "id": "d8552f6a1829066222655c6fefad941dcbf797a7",
+        "published": "2026-12-26T20:18:59+00:00",
+        "source": "note",
+        "summary": "今年も残すところ、あとわずかとなりました。 一年を振り返ってみると、特に私のフォロワーさんには「今年も忙しかったな」という方が多いのではないでしょうか。 続きをみる",
+        "title": "一年の振り返りをキャリアにつなげる、職務経歴書の活用法",
+        "url": "https://note.com/hito_lab_pt/n/n0054e2141c51"
+      },
+      {
+        "id": "a119d86c8ba7a928b21c85a79a9e2e850fea159a",
+        "published": "2026-12-26T20:13:20+00:00",
+        "source": "note",
+        "summary": "▶︎ 【ESの超裏技】全企業で選考通過率が爆上がりする超裏技はこちら 日本コロムビアグループの総合職で音楽制作を希望するとき、一括採用でも志望動機に制作への思いを書いていい？ 続きをみる",
+        "title": "日本コロムビアグループの総合職で音楽制作を希望する人へ、一括採用を踏まえた志望動機の書き方",
+        "url": "https://note.com/right_thyme4271/n/nbbb011cd0031"
+      },
+      {
+        "id": "d344cce98f8f5d853c1b4c63d6eaa263386ed503",
+        "published": "2026-12-26T20:12:25+00:00",
+        "source": "note",
+        "summary": "46歳。 転職6回。 現在は7社目の会社で、総務と経理の仕事をしている。 私の社会人生活は、地方銀行から始まった。 しかし、銀行員として働いたのは、わずか3年間だった。 仕事での失敗も多かった。 人事評価も良くなかった。 直属の上司との人間関係もうまくいかなかった。 銀行を辞めたことを、今でも後悔することがある。 そんな銀行員時代にも、良い思い出はある。 その中でも一番印象に残っているのが、一軒のパン屋さんである。 ■ 銀行員として融資を担当 銀行員時代、私は融資や住宅ローンを担当していた。 銀行に入ると、覚えなければならないことがたくさんあった。 札勘…",
+        "title": "元銀行員の私が今でも忘れられない、一軒のパン屋さん。",
+        "url": "https://note.com/lucky_mint6882/n/n616ba498b615"
+      },
+      {
+        "id": "63a19bd9663f1660606007b36af8daf92218bbf3",
+        "published": "2026-12-26T19:59:20+00:00",
+        "source": "note",
+        "summary": "こんにちは、つぶママです😊 先日、第一志望の企業の一次面接を受けてきました。 続きをみる",
+        "title": "【転職活動記録】一次面接1時間みっちり！結果は…？",
+        "url": "https://note.com/tsubuyaki_mama/n/n62069311b56a"
+      },
+      {
+        "id": "e9f67f3dd8a559efe1dac9edd0f5de765756b1b4",
+        "published": "2026-12-26T19:51:59+00:00",
+        "source": "note",
+        "summary": "面接が終わった帰り道。 「あの質問、もっとうまく答えられたのに」「ガクチカ、途中で何が言いたいか分からなくなった」 続きをみる",
+        "title": "面接帰りの電車でやる、5分の振り返りメモ。書くのは3つだけでいいです",
+        "url": "https://note.com/taro_shukatu___/n/n9a9b4e38e2cc"
+      },
+      {
+        "id": "9b59606f65eeecf2a0bb05e26536122f861d3b2b",
+        "published": "2026-12-26T19:41:00+00:00",
+        "source": "note",
+        "summary": "こんにちは、たくのすです。 公務員を辞めた人の話になると、だいたい2つの見方に分かれます。 続きをみる",
+        "title": "年末だし、公務員の退職について考えてみるかな",
+        "url": "https://note.com/tachnos/n/n3acbd40b5c52"
+      },
+      {
+        "id": "c9cf3bf49bc4efd6faaf17541245fbd63e187c59",
+        "published": "2026-12-26T19:33:58+00:00",
+        "source": "note",
+        "summary": "保育園の申込みを出してから入園するまでには、数か月かかることがあります。そのあいだに、転職が決まる、引っ越す、復職のあとは時短勤務にする、ということは起こります。 申込みのあとで状況が変わったら、選考はどうなるのでしょうか。届けは要るのか、内定はどうなるのか。 続きをみる",
+        "title": "保育園の申込みのあとに、転職・引っ越し・時短をしたら？｜東京23区のうち19区の案内を読み比べたら、転職は「1か月」で区切る区が5区、時短に条件がある区が7区でした",
+        "url": "https://note.com/tonowaorkmama/n/n3cfcf580afd3"
+      },
+      {
+        "id": "19291e94c03331b44075dbb013883f5e10b71c7d",
+        "published": "2026-12-26T19:32:18+00:00",
+        "source": "note",
+        "summary": "「結果的には、新卒のときよりも良い就活ができました」 前の会社を1年で辞めた人が、次の仕事が決まったあとに口にした言葉だそうです。 続きをみる",
+        "title": "前の会社を1年で辞めた24歳が、「新卒のときより良い就活だった」と言えた話",
+        "url": "https://note.com/kuroda_uragawa/n/n211b7a73536c"
+      },
+      {
+        "id": "ca8e6c7636dc80f60c1695be3b2e5f26454fd049",
+        "published": "2026-12-26T19:30:25+00:00",
+        "source": "note",
+        "summary": "年度末が近づくと、職場の空気に妙な間延びが出てきます。 今年度の仕事はだいたい見通しがつき、新しい年度はまだ始まっていない。その宙ぶらりんの数週間を、辞令を待ちながら過ごしている人がいます。自分がどこに置かれるのか、誰のもとで働くのか、まだ何も知らされていない。だから動きようがない。そう感じている人です。 続きをみる",
+        "title": "年度末に辞令が出る前の数週間を、動ける人はどう使っているのか",
+        "url": "https://note.com/peejutenpoi/n/nb7d7684b7899"
+      },
+      {
+        "id": "9f0104f69541adb1e5b8ad3a2ebaf219610769fd",
+        "published": "2026-12-26T19:29:33+00:00",
+        "source": "note",
+        "summary": "▶︎ 【ESの超裏技】全企業で選考通過率が爆上がりする超裏技はこちら アヲハタの自己紹介動画では、ESと何を変えてどの経験を話す？ 続きをみる",
+        "title": "果物が好きだけでは書きにくいアヲハタの志望動機を、くちどけフローズンの食感から考える",
+        "url": "https://note.com/right_thyme4271/n/n3b366466fd9a"
+      },
+      {
+        "id": "bad5eb9fdec53e69f333afed6d98c05e567d2098",
+        "published": "2026-12-26T19:21:22+00:00",
+        "source": "Qiita",
+        "summary": "はじめに 先日、学校で行われる企業説明会に参加した。 内容は、ごく一般的な企業説明会で、自分の通っている学校の卒業生の方も登壇されて入社に関することなどを話してくださった。 そこで、こんな話題が降りかかった。 「―――皆さんは早くから就職活動に取り組んでいて偉い。ほかの専...",
+        "title": "就活早期化って結局どうなん？",
+        "url": "https://qiita.com/sach1k0/items/1384fca4a90ee69d7660"
+      },
+      {
+        "id": "d659e060e368392c5580812d26472e968f32afe5",
+        "published": "2026-12-26T19:09:28+00:00",
+        "source": "note",
+        "summary": "▶︎ 【ESの超裏技】全企業で選考通過率が爆上がりする超裏技はこちら 名古屋事業所が第一希望で、ほかの拠点も気になるときはどのコースを選ぶ？ 続きをみる",
+        "title": "三菱電機エンジニアリングの事業所マッチングで併願できないとき、再応募の条件から決める第一志望",
+        "url": "https://note.com/right_thyme4271/n/n0fb420bafaa2"
+      },
+      {
+        "id": "9c5b43360eaa1478a0e9cb5c4f90e948dd0bdd52",
+        "published": "2026-12-26T18:45:55+00:00",
+        "source": "note",
+        "summary": "2029年3月に大学を卒業する人から、就活の面接は、3年生の3月1日から始まる。いまの2年生だ。 1つ上の3年生は、4年生の6月1日からだ。そこから3か月、早くなる。政府が12月15日に出した、新しいガイドラインの日程だ。 続きをみる",
+        "title": "就活早期化をAIに聞くと、5回に2回、1行目が古かった。",
+        "url": "https://note.com/eight_note3208/n/ne616e08b15da"
+      },
+      {
+        "id": "46380abbb2b47df021c3cb833e4d3ff03fef9a3c",
+        "published": "2026-12-26T17:10:40+00:00",
+        "source": "note",
+        "summary": "CKNEとは？ 続きをみる",
+        "title": "【CKNE】Certified Kubernetes Network Engineer 模擬試験500問 解答・解説付き",
+        "url": "https://note.com/it_shikaku/n/n71574040ccb6"
+      },
+      {
+        "id": "ecd7e3361ca224b24f579570422f4d36d04b9ab5",
+        "published": "2026-12-26T17:07:11+00:00",
+        "source": "note",
+        "summary": "SF-MULE-DEVとは？ 続きをみる",
+        "title": "【SF-MULE-DEV】Salesforce Certified MuleSoft Developer 模擬試験500問 解答・解説付き",
+        "url": "https://note.com/it_shikaku/n/n88b8b41aa7a0"
+      },
+      {
+        "id": "1b27a1a7479232e108439cc24785d37deb43a7f5",
+        "published": "2026-12-26T17:01:55+00:00",
+        "source": "note",
+        "summary": "SF-MCE-ADMとは？ 続きをみる",
+        "title": "【SF-MCE-ADM】Salesforce Certified Marketing Cloud Engagement Administrator 模擬試験500問 解答・解説付き",
+        "url": "https://note.com/it_shikaku/n/n011cb017580b"
+      },
+      {
         "id": "a5e9d09b783216b1fbf5eb8fc7ac253323172614",
         "published": "2026-12-26T16:58:31+00:00",
         "source": "note",
         "summary": "SN-CIS-CSMとは？ 続きをみる",
         "title": "【SN-CIS-CSM】ServiceNow Certified Implementation Specialist - Customer Service Management 模擬試験500問 解答・解説付き",
         "url": "https://note.com/it_shikaku/n/n85492847409f"
-      },
-      {
-        "id": "c97c52ca2e52d66d26980d8007f3a59aeb7eb3e2",
-        "published": "2026-12-26T16:58:12+00:00",
-        "source": "note",
-        "summary": "オンラインのグループディスカッション（GD）が近づくと、「自分はどの役職をやればいいんだろう」「コミュ力がないから落ちそう…」と不安になりますよね。 私自身、1年間の就活で大手企業から複数内定をいただくまで、最初の頃はオンラインGDで何度も苦戦しました。議論の輪に入れず「空気」になったり、逆に焦って進行役を買って出たものの話が散らかって時間切れになったり、失敗は一通り経験しています。 続きをみる",
-        "title": "【大手複数内定】オンラインGDで落ちる人の共通点3つ｜地頭・コミュ力に自信がない人の「選ぶべき役職」見極め方",
-        "url": "https://note.com/noted_ibis9226/n/nc497eaee149f"
-      },
-      {
-        "id": "225ce879e275fd93ef2b88af316b5302e6ffd113",
-        "published": "2026-12-26T16:58:09+00:00",
-        "source": "note",
-        "summary": "#就職活動 #28卒 #29卒 #博士課程 #ドクター #就活 #ES #エントリーシート #博士就活 #面接 #面談 #早期化 #就活早期化 続きをみる",
-        "title": "就活の早期化は、博士課程にとっては悪くないかもしれない。研究職以外で就活した博士の考察",
-        "url": "https://note.com/phd_shukatsu/n/n633dcc29421b"
-      },
-      {
-        "id": "205fedf42c3d2188fabf6e323db4a36840b6266b",
-        "published": "2026-12-26T16:57:52+00:00",
-        "source": "note",
-        "summary": "▶︎ 【ESの超裏技】全企業で選考通過率が爆上がりする超裏技はこちら JAFCOの投資ジョブで、同じ会社に「持分10％なら投資する、7％なら見送る」と言える根拠 続きをみる",
-        "title": "【JAFCO（ベンチャーキャピタル）企業研究】ES・面接対策・聞かれることは？｜就職難易度・選考対策・インターン・面接＋想定質問100問 内定直結",
-        "url": "https://note.com/right_thyme4271/n/n98745c3d6a50"
-      },
-      {
-        "id": "e4628b5961351d4367307797be5882feeab04a07",
-        "published": "2026-12-26T16:54:49+00:00",
-        "source": "note",
-        "summary": "「あの人、プレイヤーのときはめちゃくちゃ優秀だったのになぁ……」 「なんであの人が管理職をやっているんだろう」 続きをみる",
-        "title": "ピーターの法則は、これからさらに加速する。優秀な社員が無能な上司になる理由。",
-        "url": "https://note.com/kuto_m88/n/n6ecd7c743137"
-      },
-      {
-        "id": "81488d91663bc2ea748959fe7271988a2415f25e",
-        "published": "2026-12-26T16:49:36+00:00",
-        "source": "note",
-        "summary": "電車が止まった。 面接開始まで、あと25分。乗り換えアプリは「遅延」の文字だらけ。 続きをみる",
-        "title": "面接に遅れそうなとき、連絡は「何分遅れるか確定してから」じゃ遅い。微妙だと思った瞬間が正解です",
-        "url": "https://note.com/taro_shukatu___/n/n8c797d5990e1"
-      },
-      {
-        "id": "49c76690aefa503e089ca3dcd38610ebb1878693",
-        "published": "2026-12-26T16:48:34+00:00",
-        "source": "note",
-        "summary": "「こんなに頑張っているのに、なぜ自分は昇進できないのだろう」 「同期や後輩が管理職になっていく中で、自分だけ取り残されている気がする」 続きをみる",
-        "title": "今の会社で昇進を待つか、転職して管理職を目指すか。後悔しないための7つの判断基準",
-        "url": "https://note.com/merry_hound3252/n/nb3a4a2866291"
-      },
-      {
-        "id": "b088b5912f845973be8cf7f9c01558a53c9a9429",
-        "published": "2026-12-26T16:45:16+00:00",
-        "source": "note",
-        "summary": "▶︎ 【ESの超裏技】全企業で選考通過率が爆上がりする超裏技はこちら ロフトの志望動機に使えるのは、買った雑貨よりも、買う予定がなかったのに足を止めた売場の話 続きをみる",
-        "title": "【ロフト（生活雑貨）企業研究】ES・面接対策・聞かれることは？｜就職難易度・インターン・ES・面接対策＋想定質問100問 内定直結",
-        "url": "https://note.com/right_thyme4271/n/n6dee84be8efc"
-      },
-      {
-        "id": "af99627a9f2a1738fc9dc8e362f7abbfdabe9e71",
-        "published": "2026-12-26T16:43:48+00:00",
-        "source": "note",
-        "summary": "午後11時、自宅の机で今年の給与明細を3枚並べた。数字はほぼ横ばいで、昇給額は年間で6,000円だった。 続きをみる",
-        "title": "評価面談で頑張りが伝わらない会社員が読む4冊",
-        "url": "https://note.com/income_raise/n/n196588f3483b"
-      },
-      {
-        "id": "696ade3c67dbf723e55621dc153b31c9e071f16d",
-        "published": "2026-12-26T16:40:25+00:00",
-        "source": "note",
-        "summary": "▶︎ 【ESの超裏技】全企業で選考通過率が爆上がりする超裏技はこちら 博報堂アイ・スタジオの選考で「企画がしたい」人ほど迷う、総合職とクリエイティブ職の分かれ道 続きをみる",
-        "title": "【博報堂アイ・スタジオ企業研究】ES・面接対策・聞かれることは？｜就職難易度・インターン・ES・面接対策＋想定質問100問 内定直結",
-        "url": "https://note.com/right_thyme4271/n/n659cd6c0fc54"
-      },
-      {
-        "id": "820e404a3decbccae699c59bdf3c1f55a05705b5",
-        "published": "2026-12-26T16:39:23+00:00",
-        "source": "note",
-        "summary": "40代で会社にしがみつくと危ない。今の会社に残るべき人、離れるべき人を分ける7つの判断基準 今の会社に不満はある。 でも、40代で転職するのは怖い。 続きをみる",
-        "title": "40代で会社にしがみつくと危ない。今の会社に残るべき人、離れるべき人を分ける7つの判断基準",
-        "url": "https://note.com/fancy_mango7789/n/n1bd3c9b580d8"
-      },
-      {
-        "id": "1372ad8855d167ae9c6d076e7f83784576baa05e",
-        "published": "2026-12-26T16:31:17+00:00",
-        "source": "note",
-        "summary": "「なぜ当社か」の答えは、会社のほめ言葉ではなく、合弁2社の役割分担と、銀行との連携のルールを自分の言葉で説明できるかで決まります。 三菱UFJモルガン・スタンレー証券（以下 MUMSS）の場合、深掘りの行き先は「モルガン・スタンレーMUFG証券との違い」「銀行との連携と銀証ファイアーウォール」「日系他社・外資系との違い」の3つにほぼ集まります。 この記事は、その3つを起点にした33問を、問いの意図・答えの骨子・避けたい答えの順に整理したものです。 この記事が扱う範囲と、既刊との違い 続きをみる",
-        "title": "三菱UFJモルガン・スタンレー証券 投資銀行部門 中途面接「なぜMUMSSか」深掘り33問──野村・みずほ・SMBC日興・外資系との違いを、志望動機と前職の経験につなぐ答えの骨子つきで",
-        "url": "https://note.com/magic_squid4254/n/n1c1161953ad6"
-      },
-      {
-        "id": "1bd1f7ff6a2b206e46d206a03f1932de94497845",
-        "published": "2026-12-26T16:28:19+00:00",
-        "source": "note",
-        "summary": "▶︎ 【ESの超裏技】全企業で選考通過率が爆上がりする超裏技はこちら オーシャン ネットワーク エクスプレス ジャパンの選考対策は、船に空きがあるのに予約を引き受けられない理由から考える 続きをみる",
-        "title": "【オーシャンネットワークエクスプレスジャパン企業研究】ES・面接対策・聞かれることは？｜就職難易度・インターン・ES・面接対策＋想定質問100問 内定直結",
-        "url": "https://note.com/right_thyme4271/n/nb449c0635d8e"
-      },
-      {
-        "id": "38d1728807471a98758387754ee762bbb363d99c",
-        "published": "2026-12-26T16:28:10+00:00",
-        "source": "note",
-        "summary": "「業務を改善しました」とは言えても、「具体的に何をしましたか？」で止まってしまう。そんなときは、立派な実績を探すより、自分がしたことと、確かめた結果を分けるところから始めてみてください。 たとえば、事務の引き継ぎを改善したと話すとき。 続きをみる",
-        "title": "ChatGPTで一人模擬面接｜「具体的には？」に自分の経験で答える練習帳",
-        "url": "https://note.com/shotay/n/n675821b73355"
-      },
-      {
-        "id": "8cc046d9b7fd82499682be3322281d8b4b5aa881",
-        "published": "2026-12-26T16:26:08+00:00",
-        "source": "note",
-        "summary": "どうも、じゅごんです。2026年を振り返ります。来年も頑張ろう、どうぞよろしくお願いしますの気持ち。 続きをみる",
-        "title": "2026年 振り返り",
-        "url": "https://note.com/charm_dunlin5090/n/n83d67d4d30e0"
-      },
-      {
-        "id": "1a536c4fef8ee1ea3d4dc327bf5e745bccc24ff6",
-        "published": "2026-12-26T16:23:49+00:00",
-        "source": "note",
-        "summary": "「なぜJPモルガンか」は、最初の答えよりも、そのあとに続く2問目・3問目で差がつきます。 答えの軸は一つで、「商業銀行と投資銀行を同じグループに持つ形」を、自分が前職で見てきた顧客の課題に結びつけることです。 この記事では深掘りの問いを33問に分け、ゴールドマン・サックス（GS）、モルガン・スタンレー、日系証券との違いを、優劣ではなく「形の違い」として話すための骨子をまとめます。 33問は、会社の公開資料と、投資銀行部門（IBD）の中途面接で一般に問われる論点から、私が組み立てた想定問です。選考の回数や面接官の構成は公表されていないので、この記事では扱い…",
-        "title": "JPモルガン証券 投資銀行部門 中途面接「なぜJPモルガンか」深掘り33問──GS・モルガン・スタンレー・日系証券との違いを、志望動機と前職の経験につなぐ答えの骨子つきで",
-        "url": "https://note.com/magic_squid4254/n/n23e0c71d8a27"
-      },
-      {
-        "id": "c5abe35fc7defcd01fa981100847516cb7c36bea",
-        "published": "2026-12-26T16:23:19+00:00",
-        "source": "note",
-        "summary": "▶︎ 【ESの超裏技】全企業で選考通過率が爆上がりする超裏技はこちら 九州博報堂のESで「九州愛」に使えるのが30字なら、地名を削ってでも残したい言葉がある 続きをみる",
-        "title": "【九州博報堂企業研究】ES・面接対策・聞かれることは？｜就職難易度・インターン・ES対策・面接対策＋想定質問100問 内定直結",
-        "url": "https://note.com/right_thyme4271/n/nbfe53064db19"
-      },
-      {
-        "id": "2178e679103d4e18e16d04c76dbe1f8b8cde925c",
-        "published": "2026-12-26T16:20:37+00:00",
-        "source": "note",
-        "summary": "「なぜモルガン・スタンレーか」は、会社全体の形、日本での体制、自分の経験の3つを1本につないで答える問いです。 日本の投資銀行業務は、三菱UFJフィナンシャル・グループ（MUFG）との合弁2社のうち、三菱UFJモルガン・スタンレー証券が担うと両社の公式資料に書かれています。ここを自分の言葉で説明できないと、深掘りの2問目で答えが止まります。 この記事では、深掘りで聞かれやすい33問を「問いの意図→答えの骨子→避けたい答え」の順に整理し、他社との違いを優劣ではなく「形の違い」として話す方法をまとめます。 この記事の位置づけ 続きをみる",
-        "title": "モルガン・スタンレー 投資銀行部門 中途面接「なぜモルガン・スタンレーか」深掘り33問──GS・JPモルガン・三菱UFJモルガン・スタンレー証券との違いを、志望動機と前職の経験につなぐ答えの骨子つきで",
-        "url": "https://note.com/magic_squid4254/n/nf4cff86da297"
-      },
-      {
-        "id": "95276dfe2edb66b7551ab0ec30b9c6febab78bb1",
-        "published": "2026-12-26T16:16:14+00:00",
-        "source": "note",
-        "summary": "三井住友DSアセットマネジメント（以下、当社）は、2019年4月1日に三井住友アセットマネジメントと大和住銀投信投資顧問が合併して生まれた資産運用会社です。三井住友フィナンシャルグループ（SMFG）が50.1%を持ち、大和証券グループ本社、三井住友海上火災保険、住友生命保険、三井住友信託銀行も株主に名を連ねます。中途採用の募集ページでは、自社を「SMBCグループのコア資産運用会社」と紹介しています。 ※本記事の過去問は、選考経験者の体験談と公開情報をもとに再構成した想定問題です。 続きをみる",
-        "title": "三井住友DSアセットマネジメントの中途採用 面接過去問60問──SMBCグループのコア資産運用会社／「Be Active.」のアクティブ運用と日本株リサーチ／外部委託とプライベートマーケッツ／株主会社の議決権と利益相反管理／計算6問",
-        "url": "https://note.com/fit_mint6291/n/nc849c59ece6f"
-      },
-      {
-        "id": "be0a926d504b16d1002038b67df4964b1c0ca24a",
-        "published": "2026-12-26T16:13:29+00:00",
-        "source": "note",
-        "summary": "大学職員採用のWEBテストの受験案内が届いた方へ。 まず、メールに記載されている受験案内URLを確認してください。 続きをみる",
-        "title": "【大学職員採用】TAP（empweb21.com）のWEBテスト徹底攻略｜出題傾向・対策30問・全問解説付き【新卒・中途対応】",
-        "url": "https://note.com/yuta0615/n/n06f9aac54a68"
       },
       {
         "id": "56d949e0a4f1fdd6668e909eaa9645b5e08f8440",
@@ -202,38 +250,6 @@
         "url": "https://note.com/tetsumaroom/n/n5acea501294a"
       },
       {
-        "id": "3fb62072f2e5619a42832a7a9bcba225dd8e0574",
-        "published": "2026-12-26T15:13:00+00:00",
-        "source": "note",
-        "summary": "Android開発の経験を書くとき、KotlinやJavaの名前だけ並べて終わっていませんか。Androidの仕事は、端末ごとの違いやOSのバージョン対応など、現場ならではの判断が多い職種です。そこを書かないと、仕事の難しさが伝わりません。 たとえば「Androidアプリの開発を担当しました」だけでは中身が見えません。例として書き換えるなら、「配送スタッフ向けアプリの改修を担当し、古い端末で画面が崩れる問題を調べて表示方法を見直しました。現場からは入力がしやすくなったと声をもらい、問い合わせも減りました」となります。使う人の場面が見えると、経験の価値が伝…",
-        "title": "Androidエンジニアの経験、端末対応の苦労は書けていますか",
-        "url": "https://note.com/zia_career/n/n2f3430df64fb"
-      },
-      {
-        "id": "46af8321975768cb9fdb166c3df8d4eba4c4032f",
-        "published": "2026-12-26T15:12:50+00:00",
-        "source": "note",
-        "summary": "300-540とは？ 続きをみる",
-        "title": "【300-540】Designing and Implementing Cisco Service Provider Cloud Network Infrastructure v1.0 模擬試験500問 解答・解説付き",
-        "url": "https://note.com/it_shikaku/n/n1aceb7ad37eb"
-      },
-      {
-        "id": "2d523dd2867eb577bf48502cc916798a7584b90c",
-        "published": "2026-12-26T15:04:55+00:00",
-        "source": "note",
-        "summary": "300-510とは？ 続きをみる",
-        "title": "【300-510】Implementing Cisco Service Provider Advanced Routing Solutions v1.1 模擬試験500問 解答・解説付き",
-        "url": "https://note.com/it_shikaku/n/ne867fb4f1ff4"
-      },
-      {
-        "id": "1e1690cc3968598ff34e4763e0f328df062232a2",
-        "published": "2026-12-26T14:57:51+00:00",
-        "source": "note",
-        "summary": "AB-250とは？ 続きをみる",
-        "title": "【AB-250】Transforming Contact Center Experiences with AI in Dynamics 365 模擬試験500問 解答・解説付き",
-        "url": "https://note.com/it_shikaku/n/n01bc11a43dd2"
-      },
-      {
         "id": "9ccf5f3a70c57af3a4054d5eb6c9902cd987c457",
         "published": "2026-12-25T10:05:56+00:00",
         "source": "Qiita",
@@ -264,14 +280,6 @@
         "summary": "株式会社Tekuru Advent Calendar 2026の記事としてこの記事を書いています。 こんにちは！株式会社Tekuruでアルバイトをしつつ、大学生として学業や就職活動を日々行っています。 前の記事ではGoogle ドキュメントで添削をお願いするときに 「...",
         "title": "【就活生のGoogleちょい技】Google スプレッドシートの確認をお願いするときは「このセルへのリンク」を送る！相手に探す手間をかけさせないURLの伝え方",
         "url": "https://qiita.com/10MK/items/f2d12ae725f1fc6dc2da"
-      },
-      {
-        "id": "c1447f67f96f1c27e735fe14cee133a45f3c1d74",
-        "published": "2026-12-24T10:55:46+00:00",
-        "source": "Qiita",
-        "summary": "株式会社Tekuru Advent Calendar 2026の記事としてこの記事を書いています。 こんにちは！株式会社Tekuruでアルバイトをしつつ、大学生として学業や就職活動を日々行っています。 就活でESや自己PRをGoogle ドキュメントにまとめて、先輩や...",
-        "title": "【就活生のGoogleちょい技】ESの添削をお願いするときは「見出しリンクのコピー」を送る！依頼相手に手間をかけさせないURLの伝え方",
-        "url": "https://qiita.com/10MK/items/a97591b09688ba8c1a10"
       },
       {
         "id": "a37aaec8b3424dcc9c98d0d6b70852816bcb921d",
@@ -380,10 +388,66 @@
     ],
     "tech_global": [
       {
+        "id": "dd7a0d337166cbd41ca231b58e39bfb9ae15c8f3",
+        "published": "2026-12-26T20:56:38+00:00",
+        "source": "TechCrunch",
+        "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+        "title": "It’s a tough time for influencers",
+        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+      },
+      {
+        "id": "a4eac8afee67149f76c7ec9d05fea8c1787d5d8b",
+        "published": "2026-12-26T20:44:20+00:00",
+        "source": "Hacker News (front page)",
+        "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 8 # Comments: 0",
+        "title": "UK Pirate Radio – the archive of British pirate radio stations",
+        "url": "https://ukpirateradio.co.uk/"
+      },
+      {
+        "id": "a2c63a5590a1aa25b897c9845fcd5af483558eee",
+        "published": "2026-12-26T18:25:12+00:00",
+        "source": "TechCrunch",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      },
+      {
+        "id": "f97e61c545ad606fd67aadd5c2c21d8db4ce3bac",
+        "published": "2026-12-26T17:35:31+00:00",
+        "source": "Hacker News (front page)",
+        "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 94 # Comments: 25",
+        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+      },
+      {
+        "id": "cba9a4f4f7ff15f13d9c03e9fe1e649ea5e3ea24",
+        "published": "2026-12-26T17:23:59+00:00",
+        "source": "Hacker News (front page)",
+        "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 103 # Co…",
+        "title": "Ask HN: How are you hoping to build a business in the AI era?",
+        "url": "https://news.ycombinator.com/item?id=51063812"
+      },
+      {
+        "id": "975068d68d416069b7d238d41cf943489dd845d0",
+        "published": "2026-12-26T16:48:44+00:00",
+        "source": "Hacker News (front page)",
+        "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 45 # Comments: 19",
+        "title": "My blog does not have DNSSEC any more",
+        "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html"
+      },
+      {
+        "id": "8fa88aba7f82266a94ed9ab67c69f9e81d00a407",
+        "published": "2026-12-26T16:42:17+00:00",
+        "source": "Hacker News (front page)",
+        "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t…",
+        "title": "Ask HN: What is with the whole stop reading code posts?",
+        "url": "https://news.ycombinator.com/item?id=51063238"
+      },
+      {
         "id": "a9af9ae6594c0b33f77db891c779391c359e40c8",
         "published": "2026-12-26T16:19:19+00:00",
         "source": "Hacker News (front page)",
-        "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 66 # Comments: 14",
+        "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 519 # Comments: 209",
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
       },
@@ -391,7 +455,7 @@
         "id": "771e6c0b01610f6c12bb3771ee42710628735d16",
         "published": "2026-12-26T16:09:16+00:00",
         "source": "Hacker News (front page)",
-        "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 14 # Comments: 4",
+        "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 100 # Comments: 35",
         "title": "Global Blackboard service outage due to security incident",
         "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
       },
@@ -407,32 +471,24 @@
         "id": "b26dd95c8a718c6bab0624e100a7a175d53f2198",
         "published": "2026-12-26T15:33:02+00:00",
         "source": "Hacker News (front page)",
-        "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 128 # Comments: 33",
-        "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+        "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 399 # Comments: 186",
+        "title": "If using Opus 5.6, check your projects and skills with a different provider",
         "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
       },
       {
         "id": "2dd5cb59a388c73958ddb5b16b8719aafafa97fc",
         "published": "2026-12-26T15:29:30+00:00",
         "source": "Hacker News (front page)",
-        "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 109 # Comments: 70",
+        "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 189 # Comments: 115",
         "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
         "url": "https://github.com/CyberTofue/Superintelligence-1"
-      },
-      {
-        "id": "b22f0f4dfc6cc722e950d53b0fa5c0edacbeea1a",
-        "published": "2026-12-26T15:20:23+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 142 # Comments: 66",
-        "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
       },
       {
         "id": "76ae0a6247fe05a8270842aa2a31cfe1a5bad854",
         "published": "2026-12-26T15:10:46+00:00",
         "source": "Hacker News (front page)",
         "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to b…",
-        "title": "Everyone is building something and no one is using anything",
+        "title": "Tell HN: Everyone is building something and no one is using anything",
         "url": "https://news.ycombinator.com/item?id=51061881"
       },
       {
@@ -442,38 +498,6 @@
         "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
         "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
         "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
-      },
-      {
-        "id": "c0e7367c6d103fc767287c77659bda70e9b02ee2",
-        "published": "2026-12-26T14:51:39+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 37 # Comments: 35",
-        "title": "The Bitter Lesson of Biology",
-        "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
-      },
-      {
-        "id": "99e1dd27dfcaa405e92d869c933789fbb2961f67",
-        "published": "2026-12-26T14:28:07+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 49 # Comments: 33",
-        "title": "We are investigating a security incident affecting the Gem platform",
-        "url": "https://status.gem.com"
-      },
-      {
-        "id": "cf890c362a4bea950f504e1c62ed02dd66d2d629",
-        "published": "2026-12-26T14:19:02+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives Comments URL: https://news.ycombinator.com/item?id…",
-        "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-        "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives"
-      },
-      {
-        "id": "9d2264e39ed3f7a193d28820a69027472a287a43",
-        "published": "2026-12-26T14:18:15+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "a stickman game set inside a school notebook Comments URL: https://news.ycombinator.com/item?id=51061284 Points: 7 # Comments: 0",
-        "title": "Show HN: Last Page",
-        "url": "https://last-page-game.vercel.app"
       },
       {
         "id": "b53fef626f0302add2cbfb326f05b861d0b36d85",
@@ -602,22 +626,6 @@
         "summary": "Watching Earth from spacecraft to understand what living planets look like.",
         "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
         "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
-      },
-      {
-        "id": "ff1d0d2ea57e6394c17b3b3faef36594665f0cd5",
-        "published": "2026-12-24T15:00:00+00:00",
-        "source": "TechCrunch",
-        "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-        "title": "Popular to-do app Things now works with ChatGPT and Claude",
-        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-      },
-      {
-        "id": "1c454096287dff08033c3cb9fda49edd38bb0315",
-        "published": "2026-12-24T13:45:26+00:00",
-        "source": "TechCrunch",
-        "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-        "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-        "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
       },
       {
         "id": "ef080b5efb9135a8a66de5937fc72a2db13feb8e",
@@ -1023,5 +1031,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-26T17:00:15.776009+00:00"
+  "generated_at": "2026-12-26T21:07:02.193434+00:00"
 }
