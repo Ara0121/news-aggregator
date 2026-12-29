@@ -2,244 +2,260 @@
   "categories": {
     "jobs_japan": [
       {
-        "id": "d76e35415c651e83d283b66774ca4bc6af0edceb",
-        "published": "2026-12-29T05:47:15+00:00",
+        "id": "0736df267d00c7360cd96f6ed1e8c1304d39f5d0",
+        "published": "2026-12-29T14:02:31+00:00",
         "source": "note",
-        "summary": "未経験からエンジニア転職を考える人へ、今日の数字を3本まとめます！ 続きをみる",
-        "title": "今日のエンジニア転職3本｜平均月給は34万8,500円で過去最高、DX人材不足は85.5%、自己啓発する人は35.5%",
-        "url": "https://note.com/good_willet8334/n/nb6e9a92e831c"
+        "summary": "ニュースでは賃上げと言っているのに、自分の口座に入る額は変わらない。仕事は増えているのに、給料はそのまま。会社に聞くべきか、転職を考えるべきかも分からず、迷っている。この記事は、そんな会社員が、明細2枚から原因を分け、上司に聞く文まで用意するための物です。 先に答えを書きます。 続きをみる",
+        "title": "給料が上がらないとき、何から確かめる？",
+        "url": "https://note.com/manalabel_hajime/n/n21c2eff5e315"
       },
       {
-        "id": "6802094e96507a239576e8cbeed0dfcc8b3b7cc0",
-        "published": "2026-12-29T05:46:48+00:00",
+        "id": "c86de502b3223f6a65031cf43cc4881d98c89c31",
+        "published": "2026-12-29T14:00:54+00:00",
         "source": "note",
-        "summary": "結論：「レジが混む」を「荷物のサイズ判定と、元払い・着払いの確認で手が止まる」まで分けると、書けることが出てきます。 下書きと完成版で、同じ話がこれだけ変わります（架空の例）。 前：夕方はレジが混むため、素早く正確な対応を心がけました。 後：2週間、自分が呼ばれた理由を記録すると、宅配の2つの判断に集中していると分かりました。 この記事では、失敗した案、3段階の書き直し、面接で突かれる弱点まで見せます。 完成例だけ見たい人は「3回目」へ、自分で書きたい人は「あなたの番」へ進んでください。 ■ 1回目：よくある下書き 私はコンビニのアルバイトに力を入れまし…",
-        "title": "接客バイトのガクチカが浅いと感じたら｜「レジを頑張りました」の書き直し3段階",
-        "url": "https://note.com/es_kakinaoshi/n/n571c5121ab8d"
+        "summary": "SIerで方式の検討に関わり、次はシステム全体の形を決める仕事に移りたい人がいます。ただ日本の企業では、上級SEやPMが設計の判断を兼ね、アーキテクトの役職を置かない会社もあります。 TechGo（テックゴー）の職種ガイドは、評価を左右する点に「どこまで守り、どこを割り切るかを根拠とともに説明できるか」を挙げています。方式設計書に残るのは採用した方式が中心なので、外した案の理由は書き出しておかないと面接で話せません。 続きをみる",
+        "title": "SIerからアーキテクトを目指す人がTechGoで探す求人",
+        "url": "https://note.com/hansel/n/ned92453d801c"
       },
       {
-        "id": "be314b3e2cf13c67bdc58392b89b464308c20e80",
-        "published": "2026-12-29T05:46:27+00:00",
+        "id": "cf555fa4dc2a55f28c02c8738cdfbf1eeb764861",
+        "published": "2026-12-29T13:59:34+00:00",
         "source": "note",
-        "summary": "「職務経歴書を出してと言われたけど、アルバイトの経験しかない」 「アルバイトのことを、職務経歴書に書いていいのかわからない」 続きをみる",
-        "title": "職務経歴書にアルバイトしかない人の書き方｜高卒の転職で伝わる例文【2026年】",
-        "url": "https://note.com/tenshoku_bank/n/na920ee2231e9"
+        "summary": "今日は午前中、妹2人とLINE電話。昨日やっと仕事納めをした2人と、小一時間おしゃべり。 そのあとは、「翔ぶが如く」の最後の2話を一気に観る。西南戦争さいごの城山の戦いで、政府軍7万に対し西郷側は40名だったらしい。自刃した西郷さん。その8ヶ月後、大久保さんも暗殺される。 続きをみる",
+        "title": "「翔ぶが如く」最終回を見届けたあと、ショッピングモールへ、今日もよく歩いた話",
+        "url": "https://note.com/hari_writer/n/n0631b50eede3"
       },
       {
-        "id": "6bd40a72435974b10a04ffe2ce32f9d2fac27ce2",
-        "published": "2026-12-29T05:46:06+00:00",
+        "id": "ebbb217dc43378d10853c68ed9e36128d84e72a5",
+        "published": "2026-12-29T13:58:51+00:00",
         "source": "note",
-        "summary": "この記事は、ES（エントリーシート）の作成で生成AI（文章を作るAI）の使い方に迷っている就活生向けです。結論は、完成文を書く前に、事実だけを並べた材料表を作ることです。最初の一手として、経験を一つ選び、数字と自分の行動を書き出してください。 保存用の材料表は中ほどにあります。整理用のプロンプトは末尾にあります。ESに悩む友人がいたら、中ほどの材料表だけでも渡しやすいと思います。 続きをみる",
-        "title": "就活ESの素材整理をAIに任せる｜盛らない材料表",
-        "url": "https://note.com/ai_study_hub/n/n64ecf9c5763a"
+        "summary": "今の給料に文句がある。残業も多い。でも転職活動を始める気力が、仕事終わりに残っていない。 そういう人にこそ、AIの使いどころがあります。全部を任せるんじゃない。面倒で手が止まる作業だけ、手伝わせる。 続きをみる",
+        "title": "給料が上がらない転職活動を、AIに手伝わせる。職務経歴書を「探される言葉」に直す指示文を置いておきます",
+        "url": "https://note.com/freedomjobmen/n/n9558af3cdbca"
       },
       {
-        "id": "596c77989355908d5449491d21f7b65fd3ae032b",
-        "published": "2026-12-29T05:45:29+00:00",
+        "id": "fb48bc5fb2dfa754b99e3c5bcaa7dc6e1f0b2b65",
+        "published": "2026-12-29T13:57:34+00:00",
         "source": "note",
-        "summary": "※この記事の最後にPRの案内があります。 続きをみる",
-        "title": "転職の相談先、結局どこがいい？自分で探す・エージェント・ハローワークを比べた",
-        "url": "https://note.com/nao9335/n/n0024f56e1d0e"
+        "summary": "オファー面談で「年収は480万円で考えています」と言われたら、だいたいの人はその場で安心します。今より上がるなら、なおさらです。 でも、その480万円の中身を聞きましたか。 続きをみる",
+        "title": "提示年収480万円、そのまま信じると損します。固定残業と賞与見込みを引く検算表",
+        "url": "https://note.com/freedomjobmen/n/nefcea8fdb5cd"
       },
       {
-        "id": "9890eb71c54e41f3da763b3f4bc4fa73ba954ad6",
-        "published": "2026-12-29T05:42:47+00:00",
+        "id": "bb71241000f7aa844a597787e9e84000b2a848be",
+        "published": "2026-12-29T13:53:47+00:00",
         "source": "note",
-        "summary": "強みは言葉になったのに、どこで働くかが決まらない。僕はそこで止まりました。しんどかった場面を材料に、判断の基準を作る手順を書きます。 強みが分かっても、決められなかった 続きをみる",
-        "title": "しんどかった場面から、譲れないものを見つける4ステップ",
-        "url": "https://note.com/happy_work1234/n/n6a6ab64ed357"
+        "summary": "夜間当直が明けても、 次の仕事が待っている。 トリアージの判断、 急変への対応、 家族への説明——そのすべてに 責任を負いながら、 「いつまでこれが続くのか」と 感じている先生も、 少なくないと思います。 続きをみる",
+        "title": "救急病院を辞めたい医師へ｜転職先・負担軽減・動き方を徹底解説",
+        "url": "https://note.com/dr_career_labo/n/n54d6b95672a0"
       },
       {
-        "id": "d536cb3e758a45c090d98a94daeb870bd7fc0029",
-        "published": "2026-12-29T05:41:48+00:00",
+        "id": "62a8f1713c8e31b9930951823404e14c421572d3",
+        "published": "2026-12-29T13:53:42+00:00",
         "source": "note",
-        "summary": "※本記事はアフィリエイト広告（PR）を含みます。 28卒で「企業研究をしなきゃ」と思いながら、会社のホームページを眺めて終わってしまう人へ。結論から言うと、企業研究が進まない原因は調べる量ではなく、埋める順番です。 続きをみる",
-        "title": "28卒、企業研究が進まない人へ。シートを埋める順番3つ",
-        "url": "https://note.com/kosensei/n/n6bd7294be4e7"
+        "summary": "自己紹介の欄で、いつも手が止まる。 名前を書く。そのあとが、なかなか続かない。 続きをみる",
+        "title": "自己紹介は、気が向いたら。と書いてから1年が経つので書いてみた。",
+        "url": "https://note.com/yucca_create/n/n8407ebbe2d71"
       },
       {
-        "id": "62d5e83f3eb68e1d76e69fe83f650041001b9b67",
-        "published": "2026-12-29T05:39:13+00:00",
+        "id": "adb850099723999ec44447f00d447e2ecb4b43ab",
+        "published": "2026-12-29T13:53:12+00:00",
         "source": "note",
-        "summary": "年末皆さまいかがお過ごしでしょうか。 続きをみる",
-        "title": "無職で年末満喫✌",
-        "url": "https://note.com/mmm329/n/n9b7f114ec056"
+        "summary": "「職務経歴書を生成AIで整えたいけれど、前の会社の話をどこまで入力していいの？」「AIが書いた志望動機をそのまま出して大丈夫？」と迷っている人に向けた記事です。 結論から言うと、生成AIは「文章の整理・言い換え・誤字の確認」には役立ちますが、 中身（事実）を作らせてはいけません 。また、 前職の顧客情報・社外秘・同僚の情報は入力しない のが基本です。学歴・職歴などの「重要な経歴」が事実と違うまま提出すると、入社後なら懲戒解雇、入社前なら内定取消しの理由になりうる、というのが判例の考え方です。 続きをみる",
+        "title": "履歴書・職務経歴書・志望動機に生成AIを使うときの注意【2026年12月版】入れてはいけない情報、経歴詐称のリスク、厚生労働省の履歴書様式例、手順とチェックリスト",
+        "url": "https://note.com/papajp/n/n7c1fcad4ce66"
       },
       {
-        "id": "af18f221e28160fd01540caf5bb3a6422efb0dd9",
-        "published": "2026-12-29T05:38:42+00:00",
+        "id": "aaffad6182ba6fc01f6df9eb0e6fd4f3ce57878d",
+        "published": "2026-12-29T13:51:16+00:00",
         "source": "note",
-        "summary": "本記事にはアフィリエイト広告（PR）が含まれています。 異業種転職を経験して、今は採用まわりの仕事をしています。エージェント経由で応募してくる人の書類や、エージェントからの推薦文を見ていると、「この人はエージェントの使い方がうまいな」と感じる人がいます。 続きをみる",
-        "title": "転職エージェントを味方にする人は、希望条件じゃなく「NGと数字」を渡している",
-        "url": "https://note.com/nwbqyc/n/nb76ae080bdea"
+        "summary": "在宅で働きたい。 収入も減らしたくない。 急に休んでも、気まずくならない職場がいい。 できれば、やりがいもほしい。 仕事を探し始めると、希望はいくつも出てきますよね💭 続きをみる",
+        "title": "条件が多くて決められないママへ。仕事選びで大切にしたいこと",
+        "url": "https://note.com/saya_room_/n/n03d1bfcef7dc"
       },
       {
-        "id": "8468276731ae8bbd998f84321f07ad4dbc210c2f",
-        "published": "2026-12-29T05:38:34+00:00",
+        "id": "db550ea17b98777e6c1d1c1f237238e80a193d59",
+        "published": "2026-12-29T13:48:24+00:00",
         "source": "note",
-        "summary": "【お知らせ】 明日12月30日から1月3日まで企業ニュースの投稿をお休みします。1月4日から再開します！ 今年8月後半から続けてきまして、皆さまいつもいいね、スキの反応をくださりありがとうございました。この間、記事執筆に際して常に試行錯誤してまいりましたが、今後もより良い内容になるよう頑張ってまいります。 続きをみる",
-        "title": "きょうの気になる企業ニュース（2026/12/29）",
-        "url": "https://note.com/s_ikeda/n/ne34b354f4bf5"
+        "summary": "一人で黙々と手を動かす作業は得意だ。 余計な会話をせず、目の前の仕事に集中する。決められた手順に沿って作業を進めたり、自分なりに効率のいい方法を考えたりすることは苦にならない。 続きをみる",
+        "title": "第2回 ISTP女。適職はニート。~理想と現実~",
+        "url": "https://note.com/warabi_jp/n/n1f1b57666c34"
       },
       {
-        "id": "54b6483b667d46d8cd6658c3215ff60be7dd0c3a",
-        "published": "2026-12-29T05:37:25+00:00",
+        "id": "08584107c00bd8dcf16cc3f0220aacc6f9b9e8c7",
+        "published": "2026-12-29T13:44:32+00:00",
         "source": "note",
-        "summary": "本記事にはアフィリエイト広告（PR）が含まれています。 異業種転職を経験して、今は採用まわりの仕事をしています。職務経歴書を見ていて一番もったいないと思うのが、 経験そのものは悪くないのに、言葉が前職の業界のまま になっているケースです。 続きをみる",
-        "title": "職務経歴書の自己PRが薄くなる理由。経験は「翻訳」しないと伝わらない",
-        "url": "https://note.com/nwbqyc/n/nfca7b30348f2"
+        "summary": "こんばんは。ニート生活適正化チャンネルです。 普段はポイ活だの、いかにお金をかけずに人生を楽しむかだの、そんなことばかり考えている私ですが、たまには真面目な話でもしようと思います。 続きをみる",
+        "title": "現場とバックオフィスの両方を経験して気づいた、自分の身勝手さ。",
+        "url": "https://note.com/neet_living_ch/n/nf77469b4d56e"
       },
       {
-        "id": "1d650af18e3d4502856e934dbb30c42c372773a1",
-        "published": "2026-12-29T05:37:17+00:00",
+        "id": "4cc3e04202d6584642e5307ff9c2fe8bdef39516",
+        "published": "2026-12-29T13:37:36+00:00",
         "source": "note",
-        "summary": "Matilda Books（以下、マチルダ）は、「意味を紡ぎ、居場所を創る」をミッションに、学習支援プラットフォーム『Matilda Workforce』を提供しています。 ▼ミッションについて 続きをみる",
-        "title": "“1合目”から1年。てっぺんが見えてきた2026年と、稼ぎ方の型を定めたい2027年",
-        "url": "https://note.com/matildabooks/n/n16e2b2f9f73f"
+        "summary": "年明け1月の最初の週は、ES提出と同時にWEBテストの締切が重なります。いざ制限時間のボタンを押してから「Wi-Fiが切れた」「通知が鳴って集中できない」「ブラウザが落ちた」で失点するのは、本当にもったいないですよね。 結論から言うと、勉強量と同じくらい「静かで事故らない受験環境を前もって1回整えておくこと」がスコアを安定させます。 続きをみる",
+        "title": "年明けのWEBテスト直前で慌てない。年末5分で済ませたい「受験環境」チェック",
+        "url": "https://note.com/shukatsu_3150/n/n6c8bef0363d3"
       },
       {
-        "id": "408c959bf337b3da774ed1e1e3c038c10948136a",
-        "published": "2026-12-29T05:36:26+00:00",
+        "id": "fce7bcf34a4717a50cec8d3cb007c935187c30c7",
+        "published": "2026-12-29T13:34:12+00:00",
         "source": "note",
-        "summary": "本記事にはアフィリエイト広告（PR）が含まれています。 異業種転職を経験して、今は採用まわりの仕事をしています。両方の立場に立ってみて分かったことがあります。面接で差がつくのは、立派な志望動機を暗唱できるかどうかではありません。 質問を投げられた直後の、最初の10秒の返し方 です。 続きをみる",
-        "title": "面接で採用側が最初の5分で見ているのは、志望動機じゃなくて「質問の返し方」だった",
-        "url": "https://note.com/nwbqyc/n/nb0ecaac55033"
+        "summary": "こんにちは。IT企業の現役採用担当のみのりです🌿 明日は面接。 続きをみる",
+        "title": "【保存版】面接前日に確認したい8つのこと｜現役採用担当が教える面接直前チェックリスト",
+        "url": "https://note.com/minori_career/n/na22f6b87562d"
       },
       {
-        "id": "940939a147f253878b3151093060fb0f5c1da4c4",
-        "published": "2026-12-29T05:35:42+00:00",
+        "id": "cd059e8573c6c4c56668004a1826535d817b6a3a",
+        "published": "2026-12-29T13:26:21+00:00",
         "source": "note",
-        "summary": "12月23日、日本生産性本部が労働生産性の国際比較を発表しました。日本の1時間あたりの労働生産性は、OECD加盟38か国のうち31位。1970年以降で最も低い順位です。 日本人は働きすぎなのに、なぜ生産性が低いのか。そして、それは私たちの給料とどう関係しているのか。経済学部2年の私が、数字をもとに整理してみました。 続きをみる",
-        "title": "給料の安さが気になる20〜30代向け｜日本の労働生産性が過去最低の31位。でも伸び率はG7トップ？給料とのつながりを経済学部2年が整理",
-        "url": "https://note.com/intern_invest/n/ne618da4ab89e"
+        "summary": "転職エージェントとの面談は、受け身で聞いているだけだと時間が過ぎてしまいます。 限られた時間で知りたいことを聞けるよう、手元に質問を用意しておくと安心です。 最初に確認しておきたい質問をまとめました。 続きをみる",
+        "title": "転職エージェントとの面談で最初に聞くべき質問リスト",
+        "url": "https://note.com/engcareer_memo99/n/nf3f7ec02bafa"
       },
       {
-        "id": "13d4f8236664af7698fc2a82be0b716790d8f9a6",
-        "published": "2026-12-29T05:35:29+00:00",
+        "id": "8f1c42a40f6df2ee84f40465ba9a21d0d8626e55",
+        "published": "2026-12-29T13:25:18+00:00",
         "source": "note",
-        "summary": "この記事には、明光キャリアパートナーズ エンジニア転職のアフィリエイト広告が含まれます。 求人票に「システム開発」とある。それなら、入社後もコードを書ける。 続きをみる",
-        "title": "社内SEはやめとけ？求人票で開発できる会社を見分ける方法",
-        "url": "https://note.com/tenshoku_maeni/n/ne3c962adc841"
+        "summary": "「ヘルプデスクの仕事からインフラエンジニアに移りたい」 そう考えても問い合わせ対応の経験が インフラの求人でどう評価されるのか分かりにくいものです。 続きをみる",
+        "title": "ヘルプデスクからインフラエンジニアに移れる？確認したい3つの条件",
+        "url": "https://note.com/modern_mango8114/n/n748ba962ae74"
       },
       {
-        "id": "a19a5905958754cea8e434d1e37ce98db57a62c5",
-        "published": "2026-12-29T05:34:58+00:00",
+        "id": "e95f86124f1064330e449ff4b594815d78dcdd3d",
+        "published": "2026-12-29T13:20:50+00:00",
         "source": "note",
-        "summary": "年の瀬の声 ―文学部社会学科・杉瀬奈緒の聞き取り― 十二月二十九日、大学はさらに静かになっていた。 文学部社会学科の三年生、杉瀬奈緒（すぎせ なお）は、研究室でイヤホンをつけ、録音を聞いていた。秋に地域のお年寄りに行った聞き取り調査の書き起こしが、まだ終わっていなかったのだ。 社会学では、人の話を聞くことも大切な調査になる。数字だけでは分からない暮らしの実感が、言葉の中にあるからだ。奈緒は録音を止めては巻き戻し、一言一句を文字にしていった。言い淀みも、笑い声も、そのまま記録する。逐語録（ちくごろく）とは、話された言葉をそのまま書き起こした記録のことだ。…",
-        "title": "年の瀬の声―文学部社会学科・杉瀬奈緒の聞き取り―",
-        "url": "https://note.com/koshka_neko_cat/n/nb277a5184049"
+        "summary": "ユニコーンは「将来への期待」で、ケンタウルスは「今の実績」で注目されている会社です。日本経済新聞の調査では、ケンタウルスに当たる日本企業は1位ディルバート、2位ナハトの2社でした。名前を知らなくても社会から注目されている会社はたくさんあります。就活では知名度ではなく「何に期待され、何で稼いでいるか」で会社を見ることが大切です。 ユニコーン：上場していない新興企業のうち、企業価値が10億ドル以上の会社（将来への期待） ケンタウルス：上場していない新興企業のうち、売上高が1億ドル以上の会社（今の実績） 知名度と注目度は別もの。知っている会社の中だけで選ぶと、…",
+        "title": "ユニコーンとケンタウルスとは？日本はディルバートとナハトの2社｜知名度より注目度で会社を見る就活",
+        "url": "https://note.com/shunsuke_orinavi/n/ne1bdac86eeb2"
       },
       {
-        "id": "a1c9c5e13569ece496b1896c13f65a91b888284e",
-        "published": "2026-12-29T05:33:55+00:00",
+        "id": "1e36a026bf7ffdc11740c771374f2e7a9031ad7b",
+        "published": "2026-12-29T13:14:27+00:00",
         "source": "note",
-        "summary": "ABEMAを見て、ゲームで遊んで、そのあいだに広告が流れる。スマホの中で何度も出会っているのが、サイバーエージェントの仕事です。では、いちばんもうかっているのは、どれでしょうか。 大きなスマホを輪切りにしてみたら、広告の会社のまん中で、ゲームの工房が大きくふくらんでいました。 続きをみる",
-        "title": "【就活生向け】サイバーエージェントを輪切りにしてみた｜日経225解剖図鑑 第17回",
-        "url": "https://note.com/lively_hosta320/n/n229dd6aaf0dd"
+        "summary": "私は、学部時代の4年間“ふりかえる”ことが少なかった。ふりかえる時間もなく、次々とやらなきゃいけないことが降ってきた。バタバタの4年間だったなとおもう。 それがいいのか、悪いのか 振り返らずに突き進むことで、何かが紛れていた。ずっと夢の中にいるみたいだったんだな今になって思う。 なので私にとって2026年は夢のような半年と、現実と自分に直面した少し苦しい半年だった。 何かに追われている時は、夢みたいで、ずっと心がワクワクしていて、あ、私ってこれが好きなんだ。と都度気づいて、毎日が新しかった。充実していた。全てが経験値に変わっていた。 時が止まっていたんだ…",
+        "title": "2026年をふりかえって",
+        "url": "https://note.com/famous_zephyr136/n/na419ee61dab5"
       },
       {
-        "id": "b5228d77b8d8d59cb03d25a01c39aa57f3c70971",
-        "published": "2026-12-29T05:33:39+00:00",
+        "id": "14500eaa93d68de3654f06541abbce9ec2351afc",
+        "published": "2026-12-29T13:10:32+00:00",
         "source": "note",
-        "summary": "香港の発電所へ天然ガスを届けるために必要なものは、LNGを運ぶ船だけではない。 液化天然ガス（LNG）を受け入れ、再び気体にして、陸上の発電所に供給する設備がなければ、その燃料を活用できないからだ。 続きをみる",
-        "title": "【徹底企業研究 商船三井】なぜ船でLNGを運ぶ会社が、海の上でガスを再び気体に戻し、街のビルまで所有するのか。海運市況を超える社会インフラ企業の本質",
-        "url": "https://note.com/shyuukatu_gy/n/n11299a7c8cc9"
+        "summary": "「特に困っていません」と答える相手の多くは、課題を抱えていないのではなく、課題に気づいていないだけの場合があります。理想の水準を描き、現状との差を相手自身が見られるようにし、まだ言葉になっていない悩みを先回りして言葉にすることで、提案は相手にとっての選択肢になります。 「課題はありますか」と聞いても、比べる基準がない相手からは「特にない」としか返ってこない まず理想の水準を描く。ギャップが見えること自体が、相手を引きつける力になる 現状を否定せず、理想の水準を一段上げて示し、差を相手自身に気づいてもらう 悩みを先回りして言葉にする。その精度は事前のヒアリ…",
+        "title": "「特に困っていません」と言われたら【長期インターン】相手が気づいていない課題を見せる営業の提案の仕方",
+        "url": "https://note.com/shunsuke_orinavi/n/n68a0033c8f05"
       },
       {
-        "id": "c5a491fa9543a626d8b4f76b73d4ad35c87136cb",
-        "published": "2026-12-29T05:29:03+00:00",
+        "id": "3fa3289b5b59ea67510e4c87a31f83dc0a4fb578",
+        "published": "2026-12-29T13:06:51+00:00",
         "source": "note",
-        "summary": "※本記事にはプロモーション（アフィリエイト広告）を含みます。 結論から言います。「28卒就活 氷河期 不安」と検索したあとにやるべきことは、氷河期かどうかの答え探しではありません。自分が受けたい業界の募集を、自分の目で数えることです。 続きをみる",
-        "title": "【28卒就活】氷河期と聞いて不安な人へ、志望業界の募集を自分の目で数える3つの手順【氷河期・不安・28卒】",
-        "url": "https://note.com/vast_robin1693/n/n5169179485d8"
+        "summary": "「今のポンプを使い続ける案は考えましたか」 省エネに貢献したい。だから、効率のいいポンプを提案したい。そこまで話したとき、私が面接する側なら聞いてみたいことです。 続きをみる",
+        "title": "【28卒】酉島製作所の面接対策｜技術営業の志望動機と荏原製作所との違いを考える想定63問",
+        "url": "https://note.com/moto_jinji_note/n/n3a75c6f148d1"
       },
       {
-        "id": "8f03beb5097327622d14852fe36f345396bc9560",
-        "published": "2026-12-29T05:28:44+00:00",
+        "id": "c73e4d2072981260c77519fc52d90e6480d1dc59",
+        "published": "2026-12-29T13:04:29+00:00",
         "source": "note",
-        "summary": "こんにちは。みかみです。 22卒で商社一般職で入社し、現在5年目になります。 時が経つのは本当に早いです… 5年目の今も、リモートしながら基本は定時退社をしてゆるゆると働いております。 続きをみる",
-        "title": "一般職の内定が欲しい人へ",
-        "url": "https://note.com/tsubuyaki33/n/na08cac68afd3"
+        "summary": "「味の素を志望する理由を教えてください」 ここで「うま味調味料で食卓を支えている会社だから」と答える人は、多いのではないかと思います。間違いではありません。ただ、決算を読むと、会社の姿はもう少し広く見えます。 続きをみる",
+        "title": "味の素の企業研究｜増益の大半は、調味料ではなかった【28卒・志望動機】",
+        "url": "https://note.com/mensetsuzenya/n/n95524cc0ac44"
       },
       {
-        "id": "fe3e0ec845a735f7be480a805a5ae5544b755a89",
-        "published": "2026-12-29T05:28:13+00:00",
+        "id": "d71f458e092ee80a15781c44fcf0d34462c611b4",
+        "published": "2026-12-29T13:03:28+00:00",
         "source": "note",
-        "summary": "年が明けると「今年こそ資格を取ろう」と講座を探す人が増えます。受講費用の一部が雇用保険から支給される教育訓練給付金を使えば負担を減らせますが、区分によっては、受講を始める前の手続きが必須です。順番を間違えると、条件を満たしていても受け取れません。 申込む前に確認したい順番を整理します。 続きをみる",
-        "title": "年明けに資格・講座を始める人へ｜教育訓練給付金は「受講前」の手続きが要る区分がある、申込む前にハローワークで確認",
-        "url": "https://note.com/lucky_echium160/n/ndaeae1473e6d"
+        "summary": "味の素は、何で伸びている会社でしょうか。 売上の8割近くは食品です。ところが、前期に増えた利益218億円のうち、205億円は「ヘルスケア等」という事業が生みました。中身は、半導体に使う電子材料や、薬づくりの受託などです。 続きをみる",
+        "title": "【味の素】企業研究と面接対策のマニュアル｜志望動機を決算の数字で話せる16ページ【28卒】",
+        "url": "https://note.com/mensetsuzenya/n/n1747f7c77b9f"
       },
       {
-        "id": "1491820c27d21a95f5c2bd97a3ff7f92aa60be4d",
-        "published": "2026-12-29T05:28:03+00:00",
+        "id": "2c3ded8daccc2daec2d1fce5a5c96f8aa89f46f3",
+        "published": "2026-12-29T12:55:36+00:00",
         "source": "note",
-        "summary": "目次 続きをみる",
-        "title": "パート月8万円じゃ離婚できない。収入を上げて、離婚できる自分になった話",
-        "url": "https://note.com/shinmama_kakei/n/n5dca72882fb4"
+        "summary": "営業の成果を決めるのは、こちらが何を言ったかではなく、相手にどう伝わったかです。目標を「言えた」から「伝わった」に置き換え、相手の理想・相手の前提・相手の受け取り方から言葉と話し方を組み立てます。 「言えた」と「伝わった」は別物。自分から出ていく矢印ではなく、相手に入っていく矢印に意識を向ける 相手の理想が分からなければ、何を伝えるべきかも決まらない。話を大きくしすぎず、現実的な未来を示す 言葉は「雰囲気」ではなく「印象の重み」で選ぶ。相手の前提に合わせ、質問も言葉で設計する 同じ内容でも、自信・謙虚さ・熱量が伝わる話し方かどうかで「売れそう」に見えるか…",
+        "title": "営業は「伝える」ではなく「伝わる」仕事【長期インターン】テレアポ・ロープレで響かない大学生のための話し方",
+        "url": "https://note.com/shunsuke_orinavi/n/na652f89b577d"
       },
       {
-        "id": "a1fb0a4410e116885322e38932600545033edcc2",
-        "published": "2026-12-29T04:56:37+00:00",
-        "source": "note",
-        "summary": "年収の希望はあるのに、うまく伝えられるか不安ですよね💭 実は、交渉の前に「実績の整理」ができているかどうかで伝わり方が変わります！ 続きをみる",
-        "title": "エンジニア転職 年収交渉の準備｜面談前に整理しておく実績の伝え方",
-        "url": "https://note.com/fine_sheep4196/n/n463ba301da2a"
+        "id": "f07b5bba6c6ad724f488a6d21f2dc19103c1b71f",
+        "published": "2026-12-29T12:55:17+00:00",
+        "source": "Qiita",
+        "summary": "はじめに 私はこれまでに2回、事業や子会社をまたぐ異動をしています。最初はエイチームフィナジーのカードローン事業、次に保険代理店事業、そして今は Qiita 株式会社で働いています。同じグループの中ではありますが、3つの職場で働いてきたことになります。 この記事では、その...",
+        "title": "3つの職場で働いてみた私が考えるキャリア形成について",
+        "url": "https://qiita.com/Adacchi3/items/83c4c3ff4bcb81703a60"
       },
       {
-        "id": "e6a0d75166fae63317d59c424a5937d491ec4fe4",
-        "published": "2026-12-29T04:55:06+00:00",
+        "id": "2debd765349204638cf3816ccadc3eb08517bace",
+        "published": "2026-12-29T12:45:24+00:00",
         "source": "note",
-        "summary": "夜勤と保守運用で、生活リズムが崩れていませんか？🌙 「このまま運用だけ続けていいのかな？」と不安になることもありますよね。 続きをみる",
-        "title": "インフラエンジニア 転職｜夜勤・保守運用から次へ進む相談の流れ",
-        "url": "https://note.com/fine_sheep4196/n/ne940f0412faf"
+        "summary": "PR｜本記事にはアフィリエイトリンクが含まれます。紹介するサービスの広告は東京・大阪エリアのエンジニア経験者向けです。40代の利用可否は個別にご確認ください。 「この求人、今日のうちに応募しておきますか？」 続きをみる",
+        "title": "転職エージェントに応募を急かされたら？ 40代エンジニアが面談で使える保留と辞退の言葉",
+        "url": "https://note.com/tenshoku40memo/n/n83d96fdc7525"
       },
       {
-        "id": "7b6829fdb6a778e46654827c642e1cd3ef24c4ed",
-        "published": "2026-12-29T04:48:46+00:00",
+        "id": "89f6649718ae18c073598793f9f731ddedea695c",
+        "published": "2026-12-29T11:42:15+00:00",
         "source": "note",
-        "summary": "【PR】書類が通らないときは経験不足と決める前に、規模・役割・結果の3つが書けているか見直してみてください。相談先はこちら【PR】明光キャリア https://px.a8.net/svt/ejp?a8mat=4BIS2S+DB9YR6+5P1E+5YJRM&a8sns=note 続きをみる",
-        "title": "書類が通らないエンジニアへ｜職務経歴書は経験不足より書き方を直す",
-        "url": "https://note.com/lush_lemur7831/n/n161af712c6ab"
+        "summary": "年収は今より上がる。在宅も週3日ある。やっと見つけた求人の応募画面で、手が止まる。 志望動機。 続きをみる",
+        "title": "志望動機が「お金」と「在宅」しか出てこない人へ",
+        "url": "https://note.com/glossy_sloth7167/n/ne7f356331ebe"
       },
       {
-        "id": "e3fea4be9989e16a9a059b6b635c0ecd48e484b2",
-        "published": "2026-12-29T04:46:54+00:00",
+        "id": "736615beb0e67678ef32e496786cf4070ee65c75",
+        "published": "2026-12-29T11:28:35+00:00",
         "source": "note",
-        "summary": "【PR】年収400-500万円台で止まる理由はスキルだけじゃない。判断を任されているか、実績が数字で言えるか、市場技術に触れているか。この3つを棚卸ししてみてください。相談先はこちら【PR】明光キャリア https://px.a8.net/svt/ejp?a8mat=4BIS2S+DB9YR6+5P1E+5YJRM&a8sns=note 続きをみる",
-        "title": "年収600万円の壁、エンジニアが超える条件3つ｜スキル不足だけじゃない",
-        "url": "https://note.com/lush_lemur7831/n/n374da026c6bb"
+        "summary": "「年明けに応募しよう」と決めて、気になる求人を保存し続けてきた。 気づけば一覧はスクロールしても終わらない長さになり、どれが本命だったのか自分でも思い出せない。そんな状態になっていませんか。 続きをみる",
+        "title": "応募先が多すぎる｜年明け応募、年末の棚卸し5つ",
+        "url": "https://note.com/kumikomi_job/n/nf23bf7bbc4cb"
       },
       {
-        "id": "047994b1267324435fa4e23f72749eb1c280d1d4",
-        "published": "2026-12-29T04:44:59+00:00",
+        "id": "6be34abd1589e5a8503f8f79f59b56f979c73d3f",
+        "published": "2026-12-29T11:27:10+00:00",
         "source": "note",
-        "summary": "【PR】エージェント面談で希望が伝わらないエンジニアへ。絶対条件2つ、できれば条件は理由付き、避けたい条件は場面と数字で。この3つをメモして持っていくだけで伝わり方は変わります。相談先はこちら【PR】明光キャリア https://px.a8.net/svt/ejp?a8mat=4BIS2S+DB9YR6+5P1E+5YJRM&a8sns=note 続きをみる",
-        "title": "エージェント面談で希望が伝わらないエンジニアへ｜伝え方3つ",
-        "url": "https://note.com/lush_lemur7831/n/n23d4818786ff"
+        "summary": "面接で落ちた連絡が来ると、、、その日一日、頭の中でずっと反省会が止まらなくなりますよね😢 でも結論から言うと、 落ちた理由の全部が「自分の実力不足」なわけではありません！ 悩みを36件数えた仕分けでも、 「面接に落ちたことへのメンタル面の悩み」は5件で2位タイ でした。それくらい、落ちた後の気持ちの立て直しで止まってしまう人が多いんです、、、！今回は、次の一歩に進むための「 立て直し3つ」と「確認5項目 」をメモ魔なりに整理します📝 続きをみる",
+        "title": "転職 面接で落ちた後の立て直し3つ｜気持ちを切り替える確認5項目",
+        "url": "https://note.com/it_tenshoku_memo/n/n018a46d92923"
       },
       {
-        "id": "b16c43eadd3ae5ef8047fdea0881746707487c41",
-        "published": "2026-12-29T04:32:08+00:00",
+        "id": "3571e70bdbac777ac06edb02a829b540aa9c5b42",
+        "published": "2026-12-29T11:06:51+00:00",
         "source": "note",
-        "summary": "ごきげんよう〜。 2026年もいよいよ終わりに近づいてきましたね。 最近の学習はとにかくPython一色でした。もはや家族や友人、恋人よりも長い時間を一緒に過ごした（はず）。 Pythonは世界中で沢山の人に学ばれ、AI・機械学習、データ分析、Web開発、業務自動化まで幅広く使われている言語です。 汎用性が高くできることが多いので、その分学習範囲も広範囲に渡り、理解に苦しむ場面が多々ありました…。 続きをみる",
-        "title": "ゆめさく学習記録_Level.4（12月の学習発表会）",
-        "url": "https://note.com/happy_rabbit8685/n/n87fc0044fa09"
+        "summary": "面接が終わって候補者が部屋を出たあと、面接官の仕事はまだ終わっていません。 その場にいなかった人に、その候補者のことを説明しなければなりません。面接に同席した面接官の中でも、まず意見を求められる立場の人がいます。採用を推薦する理由、見送る理由を、他の面接官に説明しなければなりません。そこで名前が残る人と、残らない人がいます。 続きをみる",
+        "title": "技術職の面接が終わったあと、名前が残る候補者、残らない候補者 ― 面接官が他の人に説明できるかどうか",
+        "url": "https://note.com/engineer_manager/n/n2bee176c4c59"
       },
       {
-        "id": "e9670c51c4e7db8dfd0ed6ddb0e125fb4cf1eda4",
-        "published": "2026-12-29T03:48:41+00:00",
+        "id": "12f80cfb52a9847cac429a8f56f115a26f04a4be",
+        "published": "2026-12-29T11:03:19+00:00",
         "source": "note",
-        "summary": "「職務経歴書、しっかり書いたはずなのに書類で落ちる」 「担当業務は全部書いた。技術スタックも漏れなく並べた」 真面目なエンジニアほど、職務経歴書が長くなります。やってきたことを漏らしたくないし、短くすると実力が伝わらない気がするからです。 続きをみる",
-        "title": "職務経歴書の「担当業務」が長すぎるエンジニアへ。採用側が最初に探している3行",
-        "url": "https://note.com/fair_mink5040/n/ne037025e2233"
+        "summary": "こんにちは！InfraDojoです！ インフラエンジニアの求人を見ていると、「サーバーエンジニア」「ネットワークエンジニア」「クラウドエンジニア」など、いろいろな呼び方が出てきますよね。「結局どれも同じ？」「未経験はどれを目指せばいいの？」と迷う方も多いと思います。この記事では、 インフラエンジニアの主な種類と違い、未経験で迷ったときの選び方 を解説します。 続きをみる",
+        "title": "インフラエンジニアの種類とは？サーバー・ネットワーク・クラウドの違いと選び方",
+        "url": "https://note.com/infradojo/n/n676c549934e2"
       },
       {
-        "id": "70655883b322ce627c1d9a98284cb010eef3be0c",
-        "published": "2026-12-29T03:38:19+00:00",
+        "id": "2a130c336620315fb036f1ee7a392d114367b3b6",
+        "published": "2026-12-29T11:01:42+00:00",
         "source": "note",
-        "summary": "みなさんこんにちは、しぐまです！ 転職活動が無事に終わってひと段落ついたので、振り返りもかねてnoteに残しておきます。 これから転職を考えている人、特に「受託開発から事業会社に行きたい」と思っている人の参考になればうれしいです。 続きをみる",
-        "title": "受託開発から機械メーカーの情シスへ。3か月で内定した転職活動まとめ",
-        "url": "https://note.com/sigmakntr/n/nfbe9d957a056"
+        "summary": "※本記事はプロモーション（PR）を含みます。 AIの進化が速すぎるからこそ、今すぐ使ったほうがいい理由があります。ChatGPTやGitHub CopilotをはじめとするAIツールの台頭により、コーディングのスピードや効率は飛躍的に向上しました。「これからの時代、エンジニアの価値はどうなるのか」と不安を感じている方も多いのではないでしょうか。 続きをみる",
+        "title": "【実践メモ】AIの進化が速すぎるからこそ、今すぐ使ったほうがいい理由！再現性を生む技術棚卸しの手順",
+        "url": "https://note.com/shuna1010/n/ndacb0bb09645"
+      },
+      {
+        "id": "1d51c9a550b3f4c2c0db0bd7d72aa09338491cb3",
+        "published": "2026-12-29T10:33:22+00:00",
+        "source": "Zenn",
+        "summary": "はじめまして。2024年10月にSATORI株式会社へ中途入社したエンジニアです。 私は新卒で安全靴メーカーに入社し、剣道の実業団に所属しながら営業職として働いていました。その後、未経験からエンジニアに転身し、佐渡島のIT企業でWebアプリケーションの開発を経験しました。 さらに、金融系システムの運用・保守業務を経て、より開発に携わりたいという思いからSATORIへ入社しました。 この記事では、少し変わった経歴を持つ私が、エンジニアを目指したきっかけやSATORIに入社した経緯、入社前後に感じたギャップ、これまでの職場との違いについて紹介します。 エンジ…",
+        "title": "営業職からエンジニアへ——SATORIに中途入社して感じた入社前後のギャップと、他社との違い",
+        "url": "https://zenn.dev/satori_tech/articles/d784432d97d939"
+      },
+      {
+        "id": "47dc8a2daa720296858830c04dfbebeb66cb679f",
+        "published": "2026-12-29T10:19:35+00:00",
+        "source": "note",
+        "summary": "※本記事にはプロモーション（アフィリエイト広告）が含まれます。 この記事で分かること 続きをみる",
+        "title": "契約更新の不安を減らす。常駐エンジニアが平時にやる備え方",
+        "url": "https://note.com/witty_roses211/n/n8240aeada7e5"
       },
       {
         "id": "fd9aef5e96f94cc279752663a21f5182742606ac",
@@ -314,14 +330,6 @@
         "url": "https://zenn.dev/edash_tech_blog/articles/ec4e7d2de25642"
       },
       {
-        "id": "cd997d687de441bacc9161467f4039afb23163b1",
-        "published": "2026-12-23T22:07:05+00:00",
-        "source": "Qiita",
-        "summary": "はじめに こんにちは。@kmrzkです。 私は約1年前、QAエンジニアとして株式会社LITALICOに転職しました。実は、その転職活動は、決して順風満帆なものではありませんでした。一方で、その転職活動を通じて、私は非常に重要な気付きを得ました。転職から1年経った今、改めて...",
-        "title": "エンジニア転職活動で30社に落ちた私が、QAエンジニアという職種と運命の会社に出会うまで",
-        "url": "https://qiita.com/kmrzk/items/140a103845cdb3d6d4eb"
-      },
-      {
         "id": "e5b29e9ac4ec48f76b85cfb7703b04d59bf5eeca",
         "published": "2026-12-20T05:22:12+00:00",
         "source": "Zenn",
@@ -376,96 +384,56 @@
         "summary": "現在、絶賛転職に勤しんでいるエンジニアです。年内に転職活動を終えたかったのですが叶わなさそうで泣いてます。 そんな訳で本日は職務経歴書の管理方法についてのお話です。 転職活動をした事がある人ならわかると思うのですが、職務経歴書の準備ってめちゃくちゃ大変ですよね？ これまでの仕事を全て整理して、文章に落とし込んで、面接を重ねる上でブラッシュアップして…とやる事が非常に多いです。 転職活動を始めようと思って最初の壁としてぶち当たるのがこの職務経歴書だと思います。 今回はそんな職務経歴書をGit管理して4か月ほど運用した結果、最高の資産が手に入った話をしたいと…",
         "title": "職務経歴書をGit管理したら最高の資産が手に入った話",
         "url": "https://zenn.dev/yymm/articles/20261208-resume-git-manage"
-      },
-      {
-        "id": "47ecd4e29d44d8a5d9d0b69d982ebd7bba9c48ef",
-        "published": "2026-12-08T13:23:00+00:00",
-        "source": "Zenn",
-        "summary": "タイトルの通りなんですが、社内転職（社内公募）でアナリティクスエンジニアのポジションに合格しました！！ 1月から新しい部署で働くことになったので、応募までの経緯や面接のこと、今やっている勉強なんかを記録として残しておこうと思います。 今の仕事はPostgreSQLの販促です。データベースに関わる仕事ではあるんですが、立ち位置としては営業寄り。 このまま続けていたら、技術営業とかアーキテクトのキャリアになっていくんじゃないか…とずっと焦っていました。 できれば転職をきっかけに、キャリアをデータアナリストに寄せたい。そう思って、実は9月ごろから社内転職のサイ…",
-        "title": "社内転職でアナリティクスエンジニア職合格したよ！！",
-        "url": "https://zenn.dev/ebidence/articles/11352b9ec19d82"
       }
     ],
     "tech_global": [
       {
-        "id": "bad9927a124a34de83e655e0ffd23765bd62604a",
-        "published": "2026-12-29T04:13:21+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 114 # Comments: 51",
-        "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-        "url": "https://emeraldbook.org/news/dec-2526-2/"
+        "id": "5d6ba2c1d2eeda0c5d5170e8731efff0516f76d6",
+        "published": "2026-12-29T13:00:18+00:00",
+        "source": "Ars Technica",
+        "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+        "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+        "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
       },
       {
-        "id": "3aee9ed1a953810d8fafa676ba8ce070108ea25d",
-        "published": "2026-12-29T03:48:08+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 13 # Comments: 1",
-        "title": "Gratitude in the Time of Private Equity",
-        "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/"
+        "id": "6577ca1e06b83efc6b0ff4258c04561549fe5022",
+        "published": "2026-12-29T13:00:00+00:00",
+        "source": "The Verge",
+        "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's o…",
+        "title": "Claude’s office suite is a logical step toward workplace slopification",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
       },
       {
-        "id": "3e948119634c1fd1852d962c34b1fbd9c612726b",
-        "published": "2026-12-29T02:34:20+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 17 # Comments: 4",
-        "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-        "url": "https://facebookresearch.github.io/DeFormer/"
+        "id": "0c742d8bacd1e99a2edac1005955a0c96090d940",
+        "published": "2026-12-29T13:00:00+00:00",
+        "source": "The Verge",
+        "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears…",
+        "title": "A guide to Congress’ big plans for Big Tech",
+        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
       },
       {
-        "id": "58f657657cdd2788c188520c38981d005fec35f9",
-        "published": "2026-12-29T01:30:04+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 77 # Comments: 47",
-        "title": "OpenRouter for Uncensored Models",
-        "url": "https://openuncensored.com"
+        "id": "5a9f6d12c25650368a853b81cf2c9ef1957ddfcd",
+        "published": "2026-12-29T12:00:15+00:00",
+        "source": "Ars Technica",
+        "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+        "title": "Film Technica: Our top picks for the best films of 2026",
+        "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
       },
       {
-        "id": "02098b1a61cb41f2b29553c0581190e7f8fdeb95",
-        "published": "2026-12-29T01:18:53+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 257 # Comments: 185",
-        "title": "Removing a fraud prevention test from Claude",
-        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        "id": "be538502a6f0ba9775e6c2026ede7ea931148910",
+        "published": "2026-12-29T12:00:00+00:00",
+        "source": "The Verge",
+        "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show u…",
+        "title": "The movies we couldn’t stop talking about in 2026",
+        "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important"
       },
       {
-        "id": "3d2199d80106420a7f97303b84f7969287b73f8f",
-        "published": "2026-12-29T01:13:50+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 123 # Comments: 49",
-        "title": "Humane",
-        "url": "https://www.yanirnulman.com/humane"
-      },
-      {
-        "id": "a37c4b687c6d8d15f92a159b990c4d61519784ed",
-        "published": "2026-12-29T01:12:08+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg Comments URL: https://news.ycombinator.com/item?id=51097384 Points: 52 # Comments: 34",
-        "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-        "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg"
-      },
-      {
-        "id": "35799d0e9f4d6f9bbb1c49b07be7da959cfb7e9d",
-        "published": "2026-12-29T01:05:50+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 63 # Comments: 37",
-        "title": "Springer Nature websites offline for days after cyberattack",
-        "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
-      },
-      {
-        "id": "7a2c0125556611ed1261396f11ec6cf3098fac7d",
-        "published": "2026-12-29T00:18:46+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 56 # Comments: 9",
-        "title": "Inference Cooperative",
-        "url": "https://inference.coop/"
-      },
-      {
-        "id": "791df0773f58e62f97d8c7bb31bdf827ab47b7eb",
-        "published": "2026-12-28T23:09:32+00:00",
-        "source": "Hacker News (front page)",
-        "summary": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 47 # Comments: 5",
-        "title": "Progress in the slow removal of high memory",
-        "url": "https://lwn.net/Articles/1111617/"
+        "id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
+        "published": "2026-12-29T11:11:29+00:00",
+        "source": "The Verge",
+        "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese devel…",
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
       },
       {
         "id": "a5afb46d3620af15ae7c363280df55d6328a6012",
@@ -644,22 +612,6 @@
         "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
       },
       {
-        "id": "b7a640fb26e669f18c5c4836b41eec29c745c6b8",
-        "published": "2026-12-28T12:00:00+00:00",
-        "source": "The Verge",
-        "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware:…",
-        "title": "The Pixel Tag is almost the best Android tracker around",
-        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
-      },
-      {
-        "id": "24aa254149a06849e19f666296e8271ed253fb63",
-        "published": "2026-12-28T12:00:00+00:00",
-        "source": "The Verge",
-        "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing…",
-        "title": "The AI race to where?",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
-      },
-      {
         "id": "9c96e181c4914d1d088f42b68d5a21c02fd57699",
         "published": "2026-12-27T22:15:00+00:00",
         "source": "TechCrunch",
@@ -668,47 +620,159 @@
         "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
       },
       {
-        "id": "7c3859b2ebca341df79fa4958e71567ee92d7f2b",
-        "published": "2026-12-27T14:00:00+00:00",
-        "source": "The Verge",
-        "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it []",
-        "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-        "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
-      },
-      {
-        "id": "13d97235e4463c2334e64d0405ff9ba14522e055",
-        "published": "2026-12-27T12:00:00+00:00",
-        "source": "The Verge",
-        "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the lan…",
-        "title": "How China’s EVs became an existential threat to the US",
-        "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
-      },
-      {
         "id": "f0b9365ea687f5246348b534e984685d2c26fa45",
         "published": "2026-12-25T11:00:28+00:00",
         "source": "Ars Technica",
         "summary": "This holiday season, give the gift of repairability.",
         "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
         "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
-      },
-      {
-        "id": "7ddd194c30394f3754499d0170d32cc3768bf244",
-        "published": "2026-12-24T18:44:38+00:00",
-        "source": "Ars Technica",
-        "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-        "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-        "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
-      },
-      {
-        "id": "f278851f40e09ed5459ba9123e416247b02af3ab",
-        "published": "2026-12-24T15:00:23+00:00",
-        "source": "Ars Technica",
-        "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-        "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-        "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
       }
     ],
     "tech_japan": [
+      {
+        "id": "e8e07dab6a1943abe7951fe21edb0dcc1940c2ca",
+        "published": "2026-12-29T14:00:00+00:00",
+        "source": "GIGAZINE",
+        "summary": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です。 続きを読む...",
+        "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
+        "url": "https://gigazine.net/news/20261229-openbot/"
+      },
+      {
+        "id": "33fc134bb240918f5d62c7176dd5f6e6bb845b57",
+        "published": "2026-12-29T13:15:00+00:00",
+        "source": "ASCII.jp",
+        "summary": "Amazon.co.jpにて、ソニー・インタラクティブエンタテインメントの「【純正品】DualSense ワイヤレスコントローラー」が販売中だ。参考価格は1万1480円だが、執筆時点では21％オフの9097円で購入できる（12月29日時点）。",
+        "title": "【1万円未満】純正DualSense ワイヤレスコントローラーが21％オフ【AmazonのPC用ゲームパッド部門でベストセラー1位】",
+        "url": "https://ascii.jp/elem/000/004/465/4465127/?rss"
+      },
+      {
+        "id": "fad313488e742e2114c09471932b04ff72495580",
+        "published": "2026-12-29T13:00:00+00:00",
+        "source": "GIGAZINE",
+        "summary": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。ところが、学術誌のJournal of Marketingに掲載された研究では、人間の従業員がいない店舗での買い物が、客に意外な影響をもたらす可能性があることが示されました。 続きを読む...",
+        "title": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
+        "url": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/"
+      },
+      {
+        "id": "f929548f41bf09fcf3f12f3f9cd56dc2b298c039",
+        "published": "2026-12-29T13:00:00+00:00",
+        "source": "ASCII.jp",
+        "summary": "Amazon.co.jpにて、EasySMXのゲームコントローラー「X05PRO」が販売中だ。過去価格は5999円だが、タイムセールにより18％オフの4949円で購入できる（12月29日時点）。",
+        "title": "Switch 2で連射やマクロ設定が使える無線ゲームコントローラー、タイムセールで5000円切り",
+        "url": "https://ascii.jp/elem/000/004/465/4465126/?rss"
+      },
+      {
+        "id": "708112b76208ce1549e0d18c84ff490e3e854f68",
+        "published": "2026-12-29T12:45:00+00:00",
+        "source": "ASCII.jp",
+        "summary": "Amazon.co.jpにて、マウスコンピューターのゲーミングデスクトップPC「G TUNE DG（RTX 5060搭載）」が販売中だ。過去価格は28万9792円だが、タイムセールにより12％オフの25万4800円で購入できる（12月29日時点）。",
+        "title": "RTX 5060＋1TB SSD搭載で25万円台！ ゲーミングデスクトップPCが12％オフでタイムセール中",
+        "url": "https://ascii.jp/elem/000/004/465/4465114/?rss"
+      },
+      {
+        "id": "2fd0e718916f4dfa81f0ccd5678bc1ed2cac118e",
+        "published": "2026-12-29T12:30:00+00:00",
+        "source": "ASCII.jp",
+        "summary": "Amazon.co.jpにて、Lenovoの15.3型ゲーミングノートPC「LOQ Essential 15IRH11」が販売中だ。過去価格は20万4800円だが、タイムセールにより30％オフの14万3380円で購入できる（12月29日時点）。",
+        "title": "軽いPCゲーム遊ぶならRTX 3050搭載15.3型液晶ゲーミングノートという選択肢も！ タイムセールで30％オフの14万3380円",
+        "url": "https://ascii.jp/elem/000/004/465/4465113/?rss"
+      },
+      {
+        "id": "051f4fece793c476f6976b9895156fe3ad51f28a",
+        "published": "2026-12-29T12:30:00+00:00",
+        "source": "ASCII.jp",
+        "summary": "FMVパソコン通販サイト「FMV Store」では、「新春！福袋セール」を開催中。",
+        "title": "FMVが福袋セール！ Core Ultra 5 322搭載の14.0型ノートPCが、なんとこの価格！",
+        "url": "https://ascii.jp/elem/000/004/465/4465029/?rss"
+      },
+      {
+        "id": "5eae9cd2d2945fb1ef968de35494be0ec70188d5",
+        "published": "2026-12-29T12:30:00+00:00",
+        "source": "ASCII.jp",
+        "summary": "DODのアウトドアチェア「スゴイッス」がAmazonで割引対象。参考価格12,100円から13％オフの10,494円で販売中。高さを4段階に調整でき、焚き火スタイルからハイスタイルまで幅広く対応する。肩まで包み込むゆったりとした設計に加え、火の粉で穴が開きにくいコットン生地を採用。焚き火を眺めながら、のんびりとキャンプの時間を過ごしたい人にぴったりの1脚だ。",
+        "title": "名前だけじゃない、機能もスゴイッス！ 高さ4段階調整で火の粉にも強いDODのアウトドアチェアが13％オフ",
+        "url": "https://ascii.jp/elem/000/004/464/4464790/?rss"
+      },
+      {
+        "id": "7993561618d5ce0a5df9b18a3c1b0e0e2026db2f",
+        "published": "2026-12-29T12:15:00+00:00",
+        "source": "ASCII.jp",
+        "summary": "Amazon.co.jpにて、LGの26.5型有機EL・WQHDゲーミングディスプレー「27GX704A-B」が販売中だ。過去価格は6万7535円だが、タイムセールにより19％オフの5万4800円で購入できる（12月29日時点）。",
+        "title": "人気のWQHD有機ELゲーミングディスプレーが19％オフで5万円台に【26.5型/240Hz/0.03ms】",
+        "url": "https://ascii.jp/elem/000/004/465/4465112/?rss"
+      },
+      {
+        "id": "ed2cb3af51309888576f922b9c2705321a8e9183",
+        "published": "2026-12-29T12:00:00+00:00",
+        "source": "ASCII.jp",
+        "summary": "Amazon.co.jpにて、アイオーデータの27型ゲーミングディスプレー「EX-GDU271ADB」が販売中だ。過去価格は3万2980円だが、タイムセールにより10％オフの2万9680円で購入できる（12月29日時点）。",
+        "title": "4K/75HzとフルHD/300Hz切替可能！ 27型ゲーミングディスプレーが10％オフで2万円台",
+        "url": "https://ascii.jp/elem/000/004/465/4465105/?rss"
+      },
+      {
+        "id": "1a8a159aa7bfbe73b58ad3fe4a22e1cab15019bc",
+        "published": "2026-12-29T12:00:00+00:00",
+        "source": "ASCII.jp",
+        "summary": "FMVパソコン通販サイト「FMV Store」では、複数のモデルを対象にセールを開催中。",
+        "title": "ゴジラファンは要注目！ ゴジラのシルエットがかっこいいノートPCが、FMV直販で10%オフ！",
+        "url": "https://ascii.jp/elem/000/004/465/4465026/?rss"
+      },
+      {
+        "id": "64ced5746c0b5b0658afc6ee519b74085aa2f54a",
+        "published": "2026-12-29T11:45:00+00:00",
+        "source": "ASCII.jp",
+        "summary": "Amazon.co.jpにて、Logicool Gのワイヤレスゲーミングヘッドセット「Logicool G G522 LIGHTSPEED」が販売中だ。過去価格は2万1111円だが、タイムセールにより22％オフの1万6500円で購入できる（12月29日時点）。",
+        "title": "Switch 2で使える軽量無線ゲーミングヘッドセット「Logicool G G522」が22％オフ【過去1ヵ月で500点以上購入】",
+        "url": "https://ascii.jp/elem/000/004/465/4465104/?rss"
+      },
+      {
+        "id": "55922f53bdfe360a4c40f8de14bdd17af710e6e8",
+        "published": "2026-12-29T11:00:00+00:00",
+        "source": "GIGAZINE",
+        "summary": "明星食品のカップ焼そば「一平ちゃん夜店の焼そば」シリーズに年末向けの紅白仕様新商品『明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦』が2026年12月28日(月)から加わったので、さっそく買ってきて食べてみました。 続きを読む...",
+        "title": "「明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦」試食レビュー、紅ショウガ風マヨと白いからしマヨの紅白マヨビームと紅白あげ玉でW紅白仕様",
+        "url": "https://gigazine.net/news/20261229-myojo-ippei-kouhaku-mayo/"
+      },
+      {
+        "id": "e320fbf7814c21b4f66437f9c407f1517af92484",
+        "published": "2026-12-29T10:30:00+00:00",
+        "source": "GIGAZINE",
+        "summary": "モンストアニメの新シリーズとして2027年冬から放送が始まる『メラ×デス 死神と僕の異常な恋』の第1話・第2話が2026年12月29日20時からYouTubeで先行配信されます。 続きを読む...",
+        "title": "2026年12月29日のヘッドラインニュース",
+        "url": "https://gigazine.net/news/20261229-headline/"
+      },
+      {
+        "id": "e44cf58856d561dcba7e325b34990796132f9371",
+        "published": "2026-12-29T10:00:00+00:00",
+        "source": "GIGAZINE",
+        "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、Airbnbから開示された機密資料の分析にOpenAIのAIエージェント「Codex」を使用しており、問題となったのは機密資料をAIに読ませる前に情報漏えい対策を講じている旨をAirbnbに書面で証明していなかったことです。 続きを読む...",
+        "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
+        "url": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/"
+      },
+      {
+        "id": "25d576fee7509020f4f356d50a553adf54011022",
+        "published": "2026-12-29T09:00:00+00:00",
+        "source": "GIGAZINE",
+        "summary": "自分の専門分野の数学をプログラミング言語のLeanを用いて形式化するプロジェクトに関する解説を、数学教授・量子トポロジストのデビッド・ジョーダン氏がAnthropicのサイトに投稿しました。Anthropicのエンジニアと協力して高品質な形式化数学を大規模に構築・テスト・監査するためのツールキット「ゴールデンライブラリ」が開発されました。ゴールデンライブラリはこれまでLeanがほとんど関与していなかった、コボルディズム仮説や幾何学的ラングランズ予想の証明といった量子トポロジーの重要かつ活発な分野をカバーしています。 続きを読む...",
+        "title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
+        "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/"
+      },
+      {
+        "id": "8e848c53e6be98068687161e89644b352513f95c",
+        "published": "2026-12-29T08:12:13+00:00",
+        "source": "ITmedia NEWS",
+        "summary": "マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があったのか。デジタル庁の公表内容を手掛かりに考える。",
+        "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
+        "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/"
+      },
+      {
+        "id": "b38c7b0aa22583d5da74c7edb7beea39d6b2b267",
+        "published": "2026-12-29T08:00:00+00:00",
+        "source": "GIGAZINE",
+        "summary": "サンワサプライの「プログラマブルキーボード(400-SKB085)」は12キーの青軸メカニカルキースイッチを搭載した小型キーボードで、各キーにキーボードショートカットやマウス操作、文字入力、アプリ起動などを割り当てることで、片手デバイスとして活用することができます。そんなプログラマブルキーボードをGIGAZINEのプレゼント企画用に提供してもらえたので、実際に使ってみました。 続きを読む...",
+        "title": "12個のキーにショートカットや文字入力を割り当てられるサンワサプライの片手デバイス「プログラマブルキーボード」レビュー",
+        "url": "https://gigazine.net/news/20261229-programmable-key-400-skb085/"
+      },
       {
         "id": "cfe919d74e5e09719ebb3c80173c6cd3317f5b20",
         "published": "2026-12-29T05:48:00+00:00",
@@ -716,14 +780,6 @@
         "summary": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 続きを読む...",
         "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
         "url": "https://gigazine.net/news/20261229-codex-iphone-app/"
-      },
-      {
-        "id": "da656f4bbebc9716b8346d3f0f2fa88cdb90d55e",
-        "published": "2026-12-29T04:00:00+00:00",
-        "source": "ASCII.jp",
-        "summary": "円安に原油高、人件費の高騰など、複合的な要因が重なり物価高の昨今。生活を守るため日々節約に勤しんでいるが、そればかりだと人生が窮屈になってしまう。ボーナスの時くらい、自分にご褒美をあげたいものだ。そこでボーナスで買いたい、生活をアゲる、気分をアゲる家電をセレクトしてみた。",
-        "title": "掃除機から身の回りのエチケット、調理家電まで！ ボーナスで買いたい【プチ贅沢家電12選】特集",
-        "url": "https://ascii.jp/elem/000/004/465/4465036/?rss"
       },
       {
         "id": "1b6fa5b0a3e0de415b0bb0d6fd8fc9c4cce1f158",
@@ -734,84 +790,12 @@
         "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/"
       },
       {
-        "id": "f263a03a8858ca4edbd41cfdeafd01f99e68ffc1",
-        "published": "2026-12-29T03:00:00+00:00",
-        "source": "ASCII.jp",
-        "summary": "職場や学校にと、日常的にノートPCを持ち運んで使いたいなら、やっぱり1kg前後のモバイル機が断然便利です！ バックパック、ビジネスバッグ、いずれに入れるにしても持ち運び時の肩への負荷が全然違います。",
-        "title": "毎日持ち歩くなら約1kgの軽さが基本！ 最新モバイルノートPC特集",
-        "url": "https://ascii.jp/elem/000/004/465/4465045/?rss"
-      },
-      {
-        "id": "7eb0fdd7f9078b577c57c1fc42f545d6c327c6ed",
-        "published": "2026-12-29T03:00:00+00:00",
-        "source": "ASCII.jp",
-        "summary": "AIの活用で脆弱性の発見が加速し、2026年にiOSで修正された脆弱性は前年の2倍を超えた。攻撃者もAIを使うなか、今後はスマホのOSアップデートの緊急性を利用者にわかりやすく伝える工夫が求められる。",
-        "title": "iPhoneの脆弱性修正が1年で倍増 AI時代に「あとでアップデート」は危険か",
-        "url": "https://ascii.jp/elem/000/004/465/4465006/?rss"
-      },
-      {
-        "id": "7590627356eb9c87e9367862cdb7ead91191d890",
-        "published": "2026-12-29T03:00:00+00:00",
-        "source": "ASCII.jp",
-        "summary": "年末年始に自分や家族のAndroidスマホを点検しよう。偽アプリによる乗っ取りや不正送金を防ぐために確認したい3つの設定と、セキュリティ更新の提供状況から買い替えのタイミングを判断する方法を紹介する。",
-        "title": "帰省したら親のAndroidスマホをチェック！ 不正送金を防ぐ3つの設定",
-        "url": "https://ascii.jp/elem/000/004/465/4465002/?rss"
-      },
-      {
-        "id": "fd7cf1e28c90d2e324b80903d3915a7b226fc591",
-        "published": "2026-12-29T03:00:00+00:00",
-        "source": "ASCII.jp",
-        "summary": "昨年比約2倍の600名が参加したKDDI×トムスのファン感謝祭2026をレポートします。SUPER GT／SUPER FORMULA車両やINFOBAR ZEROの展示に加え、舘会長の「完敗」との反省と来季への決意、小林可夢偉選手のAI動画、坪井翔選手と友野ゆみさんの卒業式まで紹介します。",
-        "title": "可夢偉が30分でAI動画作成＆少年から坪井選手に鋭い質問!? INFOBAR ZERO展示もあったトムス＆KDDI感謝祭レポ",
-        "url": "https://ascii.jp/elem/000/004/464/4464968/?rss"
-      },
-      {
-        "id": "f6fc3e2417b5ebe7842ecc6e88a5a3a1b3840949",
-        "published": "2026-12-29T03:00:00+00:00",
-        "source": "ASCII.jp",
-        "summary": "大阪（伊丹）からの直行便が通年運航となり、ぐっと身近になった北海道・旭川。世界に誇る旭川家具、明治の酒蔵を受け継ぐ醤油蔵、日本初の恒久的な歩行者天国など、冬に訪れたい旭川・道北の魅力を紹介する。",
-        "title": "【北海道・旭川＆道北Best5】大阪から2時間足らず！ 動物園だけじゃない、家具と酒と絶品グルメを巡る冬の旭川",
-        "url": "https://ascii.jp/elem/000/004/464/4464642/?rss"
-      },
-      {
-        "id": "fb790fcd574edfb09e848643f852473ddd28f546",
-        "published": "2026-12-29T03:00:00+00:00",
-        "source": "ASCII.jp",
-        "summary": "量産車で世界唯一の直列5気筒エンジンとクワトロを搭載するアウディ「RS3」を徹底リポートします。オプション込み1040万円の価格に驚きつつも、ニュルでシビックTYPE Rより10秒以上速い400PSの走りと普段使いの実用性に納得。最後の純ガソリン車として選ぶ価値に迫ります。",
-        "title": "ニュルでシビックTYPE Rを10秒以上ぶっちぎるアウディ「RS3」の衝撃",
-        "url": "https://ascii.jp/elem/000/004/464/4464230/?rss"
-      },
-      {
-        "id": "903317413cf3966bbae48219ff4f5ea2a6414812",
-        "published": "2026-12-29T03:00:00+00:00",
-        "source": "ASCII.jp",
-        "summary": "Google×Samsung×Gentle Monsterのスマートグラス「Intelligent Eyewear」（約7万8700円）をソウルで購入しレビューします。約41gの軽さや自然な外観、メニューを見てGeminiに相談できる魅力に加え、リージョン制限や騒音下の聞き取りにくさなどの課題も解説します。",
-        "title": "Google×サムスンの注目機「Gentle Monster Intelligent Eyewear」は約7万8700円で買いか？ アプリの手薄さと今後の課題を本音検証",
-        "url": "https://ascii.jp/elem/000/004/464/4464217/?rss"
-      },
-      {
         "id": "6bd8cbcc3cf8885213e491b0480d36bc3f548b96",
         "published": "2026-12-29T02:54:02+00:00",
         "source": "ITmedia NEWS",
         "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
         "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
         "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
-      },
-      {
-        "id": "4e63b38e498ed820d21dba8cb1640bf616f8b904",
-        "published": "2026-12-29T02:30:00+00:00",
-        "source": "ASCII.jp",
-        "summary": "「Dell 14S（DS14270）」は、デルが展開する14型モバイルノートPCです。最新世代のインテル Core シリーズ3プロセッサーを搭載し、日常の事務作業からオンライン会議まで軽快にこなせる基本性能を備えています。",
-        "title": "【14型ノートPC】デルっぽくないカラーで優越感。最新スペック搭載、長く使うならこういうのがいい「Dell 14S」",
-        "url": "https://ascii.jp/elem/000/004/465/4465044/?rss"
-      },
-      {
-        "id": "777e445373495f2f5cb0ef6f471ec86487cbc4f8",
-        "published": "2026-12-29T02:10:00+00:00",
-        "source": "ASCII.jp",
-        "summary": "いつメンの推し活が地図に飛んでくる！友だち同士で楽しむ推し活共有SNS「Aster」新バージョンをリリース",
-        "title": "いつメンの推し活が地図に飛んでくる！友だち同士で楽しむ推し活共有SNS「Aster」新バージョンをリリース",
-        "url": "https://ascii.jp/elem/000/004/465/4465079/?rss"
       },
       {
         "id": "57ba0e3cb1d553a9dfb5ed1a1d35d3230471a898",
@@ -828,14 +812,6 @@
         "summary": "GIGAZINEで年に3回実施しているプレゼントアンケートで、GIGAZINE読者がPCやスマートフォンでどんなメールクライアントやアプリを利用しているのか調査してみました。 続きを読む...",
         "title": "みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた",
         "url": "https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/"
-      },
-      {
-        "id": "7283d49b967d41462f123923e121586ed119f9b4",
-        "published": "2026-12-28T23:00:00+00:00",
-        "source": "GIGAZINE",
-        "summary": "映画『ジョーズ』の影響でサメは凶暴で危険だというイメージが世間に浸透していますが、危険ではあるものの、実はジョーズほど凶暴ではありません。このようなサメに関するよくある誤解を海洋学の専門家が解説しました。 続きを読む...",
-        "title": "「サメ」に関する4つのウソ・ホント",
-        "url": "https://gigazine.net/news/20261229-shark-myths/"
       },
       {
         "id": "096d172ab9cee6d463c6a5366925532a8523634a",
@@ -870,60 +846,12 @@
         "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168469.html"
       },
       {
-        "id": "2918636d1084d69ba3db65417bcb1c4912ec2f53",
-        "published": "2026-12-28T14:00:00+00:00",
-        "source": "GIGAZINE",
-        "summary": "AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で「どのボタンをクリックすればよいか」が文章だけでは伝わりにくいことがあります。そこでmacOSの画面上に大きな矢印・四角・テキストを直接描画し、操作する場所を視覚的に案内できるオープンソースのコマンドラインツールとAIエージェント向けスキルが「big-arrow-on-the-screen」です。 続きを読む...",
-        "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
-        "url": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/"
-      },
-      {
-        "id": "6e1e6be4072e33df2be3bd7f23d5e753080ce261",
-        "published": "2026-12-28T12:15:00+00:00",
-        "source": "GIGAZINE",
-        "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...",
-        "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
-        "url": "https://gigazine.net/news/20261228-amazon-instinct/"
-      },
-      {
-        "id": "20335c8df93fe46395849ef70521e57513886027",
-        "published": "2026-12-28T12:00:00+00:00",
-        "source": "GIGAZINE",
-        "summary": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 続きを読む...",
-        "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
-        "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/"
-      },
-      {
-        "id": "efaba80c13d513210c6fec9b2b1500e3035abda3",
-        "published": "2026-12-28T11:00:00+00:00",
-        "source": "GIGAZINE",
-        "summary": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。 続きを読む...",
-        "title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
-        "url": "https://gigazine.net/news/20261228-canva-ai-report/"
-      },
-      {
-        "id": "c76017aa3a5200305a91954b17cbda8fb0749fad",
-        "published": "2026-12-28T10:40:00+00:00",
-        "source": "GIGAZINE",
-        "summary": "産業用ロボットを手がける川崎重工業の橋本康彦社長が経済誌・Finaicial Timesに対し、人型(ヒューマノイド)ロボットが過大評価されていて工場での量産タスクへの導入はほぼ無意味だという見解を示したことがわかりました。 続きを読む...",
-        "title": "川崎重工の橋本社長が汎用ロボットは特化型ハードウェアに及ばず人型ロボット開発競争を「ほぼ無意味」と指摘",
-        "url": "https://gigazine.net/news/20261228-kawasaki-ceo-humanoids/"
-      },
-      {
         "id": "2649afe554203835085580511b58e70c16863280",
         "published": "2026-12-28T10:04:15+00:00",
         "source": "ITmedia NEWS",
         "summary": "三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗っ取りは本当に起こり得るのか、どう備えればよいのかを、セキュリティ企業ラックの専門家に聞いた。",
         "title": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
         "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/"
-      },
-      {
-        "id": "b563fb29c8b49f4e47147d1216ce331715119313",
-        "published": "2026-12-28T10:04:00+00:00",
-        "source": "GIGAZINE",
-        "summary": "アニメ『ゴールデンカムイ』のシリーズ完結編となる劇場先行版『暴走列車編』の2027年3月26日(金)公開決定を記念して、YouTubeでTVアニメ第1期実況動画の無料配信が決定しました。コメントやリアクションを担当するのは北海道とも縁があるコンビ・錦鯉で、第8話から第11話にはゲストとしてなだぎ武さんも参加しています。 続きを読む...",
-        "title": "2026年12月28日のヘッドラインニュース",
-        "url": "https://gigazine.net/news/20261228-headline/"
       },
       {
         "id": "d0fa97c81d8a6573788f663bfeec535828177480",
@@ -990,14 +918,6 @@
         "url": "https://pc.watch.impress.co.jp/docs/news/2168458.html"
       },
       {
-        "id": "fcfdabd1d7b17bb0d158b488f3ab2fb27a39f592",
-        "published": "2026-12-28T00:35:10+00:00",
-        "source": "ITmedia NEWS",
-        "summary": "「IKEA Family」の会員で、レビューの依頼をメールを受け取った顧客の一部が対象。",
-        "title": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
-        "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/"
-      },
-      {
         "id": "eb0487b89762211117289898fb6b72c6ee165cb6",
         "published": "2026-12-27T23:45:00+00:00",
         "source": "PC Watch",
@@ -1031,5 +951,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-29T05:49:27.652624+00:00"
+  "generated_at": "2026-12-29T14:02:46.595105+00:00"
 }
